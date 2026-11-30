@@ -50,7 +50,12 @@ jobs:
           PY
 
       - name: Mağaza bilgilerini gönder
+        env:
+          FASTLANE_SKIP_UPDATE_CHECK: "1"
+          FASTLANE_HIDE_CHANGELOG: "1"
         run: |
+          # Deliverfile yoksa fastlane "oluşturayım mı?" diye sorup duruyor
+          touch Deliverfile
           EKRAN="--skip_screenshots true"
           if [ "${{ inputs.ekran_goruntuleri }}" = "true" ]; then
             EKRAN="--screenshots_path ios/fastlane/screenshots --overwrite_screenshots true"
