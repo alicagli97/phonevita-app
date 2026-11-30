@@ -1,0 +1,43 @@
+{
+  "lang_name": "Italiano",
+  "tagline": "Testa · Pulisci · Cura",
+  "captions": {
+    "home": "11 strumenti per testare e curare il telefono",
+    "speaker": "Espelli l'acqua dall'altoparlante",
+    "touch": "Trova problemi di touch e schermo",
+    "hardware": "Conosci il tuo hardware",
+    "root": "Il tuo telefono ha il root?",
+    "battery": "Tieni d'occhio la batteria",
+    "mic": "Prova il microfono",
+    "sensors": "Controlla ogni sensore",
+    "pixel": "Riattiva i pixel bloccati"
+  },
+  "support_title": "Assistenza",
+  "contact_h": "Contatti",
+  "contact_p": "Domande, suggerimenti o un problema? Scrivici e ti risponderemo il prima possibile.",
+  "faq_h": "Domande frequenti",
+  "faq": [
+    ["La pulizia dell'altoparlante non ha funzionato. Cosa faccio?", "Alza il volume al massimo, tieni il telefono con l'altoparlante rivolto verso il basso e avvia la pulizia 2-3 volte. Se il suono resta ovattato quando il telefono è asciutto, l'altoparlante potrebbe richiedere assistenza."],
+    ["La riparazione pixel può sistemare i pixel morti?", "Può aiutare con i pixel bloccati (un punto che resta di un colore). I pixel morti completamente neri sono un guasto hardware che il software non può riparare."],
+    ["Perché l'app chiede l'accesso a fotocamera e microfono?", "Solo per i test di fotocamera e microfono. Immagini e registrazioni restano sul dispositivo e non vengono mai caricate."],
+    ["Perché non vedo la salute della batteria su iPhone?", "iOS non condivide la salute della batteria con le app. Puoi vederla in Impostazioni > Batteria > Stato e ricarica della batteria."],
+    ["Il controllo root mostra un avviso, ma il mio telefono non ha il root.", "Alcuni controlli, come il bootloader sbloccato, sono avvisi e non una prova di root. Anche emulatori e build di sviluppo possono attivarli."]
+  ],
+  "privacy_link": "Informativa sulla privacy",
+  "support_link": "Assistenza",
+  "privacy_title": "Informativa sulla privacy",
+  "updated": "Ultimo aggiornamento: {date}",
+  "privacy": [
+    ["Panoramica", "PhoneVita (\"l'app\") è sviluppata da {developer}. Questa informativa spiega come l'app gestisce le tue informazioni. In breve: l'app non raccoglie dati personali, non salva nulla su server e non condivide dati con nessuno."],
+    ["Dati raccolti", "Nessuno. L'app non ha account, strumenti di analisi o pubblicità e non invia dati tramite internet."],
+    ["Fotocamera", "Usata solo per mostrare l'anteprima dal vivo nel test fotocamera. Non vengono salvate foto né video."],
+    ["Microfono", "Usato solo nel test microfono per registrare una breve clip, salvata temporaneamente sul dispositivo per poterla riascoltare. Non viene mai caricata e viene sostituita al test successivo."],
+    ["Biometria", "La verifica di impronta e volto è gestita interamente dal sistema operativo. L'app sa solo se la verifica è riuscita."],
+    ["Informazioni sul dispositivo", "Le informazioni su hardware, batteria, sensori e sicurezza vengono lette e mostrate solo sul dispositivo. Non vengono salvate né trasmesse."],
+    ["Terze parti", "Non vendiamo, affittiamo o condividiamo dati con terze parti."],
+    ["Minori", "L'app non raccoglie consapevolmente dati da nessuno, compresi i minori di 13 anni."],
+    ["Modifiche", "Se questa informativa cambia, aggiorneremo questa pagina e la data indicata sopra."],
+    ["Contatti", "Per domande su questa informativa, scrivici a {email}."]
+  ],
+  "footer": "© {year} {developer}. Tutti i diritti riservati."
+}

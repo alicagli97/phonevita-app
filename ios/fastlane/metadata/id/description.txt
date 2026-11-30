@@ -1,0 +1,22 @@
+PhoneVita menghadirkan 10 alat praktis untuk menguji, membersihkan, dan merawat ponsel Anda dalam satu aplikasi. Cari tahu apakah layar, speaker, mikrofon, kamera, sensor, dan baterai berfungsi dengan baik, sekaligus dapatkan tips perawatan yang berguna.
+
+FITUR
+• Pembersih Speaker: memutar nada frekuensi rendah yang membantu mendorong air dan debu keluar dari speaker.
+• Perbaikan Piksel: siklus warna cepat yang dapat membantu menghidupkan kembali piksel macet.
+• Tes Layar: kisi sentuh, tes piksel mati, dan gradasi warna.
+• Tes Kamera: periksa kamera depan dan belakang serta flash, dengan tips membersihkan lensa.
+• Tes Mikrofon: rekam klip singkat, putar ulang, dan lihat level input.
+• Pembersih Port Pengisian: getaran dan suara membantu melepaskan debu, plus saran pembersihan yang aman.
+• Tes Getaran: getaran pendek, panjang, dan berpola dengan kekuatan yang dapat diatur pada perangkat yang mendukung.
+• Tes Sensor: akselerometer, giroskop, kompas, dan Face ID / Touch ID.
+• Status Baterai: level, status pengisian, dan tips agar baterai lebih awet.
+• Info Perangkat Keras: model, RAM, penyimpanan, layar, dan detail sistem.
+
+PRIVASI DIUTAMAKAN
+• Tanpa perlu mendaftar.
+• Berfungsi secara offline.
+• Rekaman mikrofon tetap di perangkat Anda dan tidak pernah diunggah.
+
+Tersedia dalam 12 bahasa dan otomatis mengikuti bahasa perangkat Anda.
+
+Catatan: PhoneVita tidak dapat memperbaiki kerusakan fisik perangkat keras. Jika masalah berlanjut, hubungi pusat servis resmi.

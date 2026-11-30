@@ -1,0 +1,82 @@
+{
+  "play_locale": "fr-FR",
+  "ios_locale": "fr-FR",
+  "name": "PhoneVita : test et entretien",
+  "subtitle": "Nettoyage haut-parleur & tests",
+  "short": "Nettoyeur de haut-parleur, pixels bloqués, tests écran/capteurs, batterie, root",
+  "promo": "De l'eau dans le haut-parleur ? Un pixel bloqué ? Testez et entretenez écran, haut-parleurs, caméras, capteurs et batterie avec 11 outils simples.",
+  "keywords": "nettoyer haut parleur,eau,pixel mort,test ecran,tactile,micro,batterie,capteur",
+  "intro": "PhoneVita réunit 11 outils pratiques pour tester, nettoyer et entretenir votre téléphone. Vérifiez que l'écran, les haut-parleurs, le micro, les caméras, les capteurs et la batterie fonctionnent bien, et profitez de conseils d'entretien utiles.",
+  "features_header": "AU PROGRAMME",
+  "f": [
+    [
+      "Nettoyeur de haut-parleur",
+      "des sons basse fréquence aident à expulser l'eau et la poussière du haut-parleur."
+    ],
+    [
+      "Réparateur de pixels",
+      "des cycles de couleurs rapides peuvent aider à réveiller les pixels bloqués."
+    ],
+    [
+      "Test de l'écran",
+      "grille tactile, test des pixels morts et dégradés de couleurs."
+    ],
+    [
+      "Test de l'appareil photo",
+      "vérifiez les caméras avant et arrière et le flash, avec des conseils pour nettoyer l'objectif."
+    ],
+    [
+      "Test du micro",
+      "enregistrez un court extrait, réécoutez-le et voyez le niveau d'entrée."
+    ],
+    [
+      "Nettoyeur de port de charge",
+      "vibration et son aident à décoller la poussière, avec des conseils de nettoyage sûr."
+    ],
+    [
+      "Test de vibration",
+      "vibrations courtes, longues et en motifs, intensité réglable sur les appareils compatibles."
+    ]
+  ],
+  "fa": [
+    [
+      "Test des capteurs",
+      "accéléromètre, gyroscope, boussole et empreinte / déverrouillage facial."
+    ],
+    [
+      "État de la batterie",
+      "niveau, santé, température, tension et conseils pour une meilleure autonomie."
+    ],
+    [
+      "Infos matériel",
+      "puce, cœurs, RAM, stockage, écran, capteurs et plus."
+    ],
+    [
+      "Vérification root",
+      "recherche les signes de root, de bootloader déverrouillé et de réglages système modifiés."
+    ]
+  ],
+  "fi": [
+    [
+      "Test des capteurs",
+      "accéléromètre, gyroscope, boussole et Face ID / Touch ID."
+    ],
+    [
+      "État de la batterie",
+      "niveau, état de charge et conseils pour une meilleure autonomie."
+    ],
+    [
+      "Infos matériel",
+      "modèle, RAM, stockage, écran et détails du système."
+    ]
+  ],
+  "privacy_header": "VOTRE VIE PRIVÉE D'ABORD",
+  "privacy": [
+    "Aucune inscription requise.",
+    "Fonctionne hors ligne.",
+    "Les enregistrements du micro restent sur votre appareil et ne sont jamais envoyés."
+  ],
+  "languages": "Disponible en 12 langues, suit automatiquement la langue de votre appareil.",
+  "note": "Remarque : PhoneVita ne peut pas réparer les dommages matériels. Si un problème persiste, contactez un centre de service agréé.",
+  "changelog": "Première version de PhoneVita : 11 outils pour tester, nettoyer et entretenir votre téléphone."
+}

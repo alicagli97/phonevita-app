@@ -1,0 +1,82 @@
+{
+  "play_locale": "id",
+  "ios_locale": "id",
+  "name": "PhoneVita: Tes & Rawat HP",
+  "subtitle": "Pembersih speaker & tes HP",
+  "short": "Pembersih speaker, perbaikan piksel, tes layar & sensor, baterai, dan cek root.",
+  "promo": "Speaker kemasukan air? Ada piksel macet? Uji dan rawat layar, speaker, kamera, sensor, dan baterai dengan 11 alat yang mudah digunakan.",
+  "keywords": "pembersih speaker,buang air,piksel mati,tes layar,tes sentuh,mikrofon,baterai,sensor",
+  "intro": "PhoneVita menghadirkan 11 alat praktis untuk menguji, membersihkan, dan merawat ponsel Anda dalam satu aplikasi. Cari tahu apakah layar, speaker, mikrofon, kamera, sensor, dan baterai berfungsi dengan baik, sekaligus dapatkan tips perawatan yang berguna.",
+  "features_header": "FITUR",
+  "f": [
+    [
+      "Pembersih Speaker",
+      "memutar nada frekuensi rendah yang membantu mendorong air dan debu keluar dari speaker."
+    ],
+    [
+      "Perbaikan Piksel",
+      "siklus warna cepat yang dapat membantu menghidupkan kembali piksel macet."
+    ],
+    [
+      "Tes Layar",
+      "kisi sentuh, tes piksel mati, dan gradasi warna."
+    ],
+    [
+      "Tes Kamera",
+      "periksa kamera depan dan belakang serta flash, dengan tips membersihkan lensa."
+    ],
+    [
+      "Tes Mikrofon",
+      "rekam klip singkat, putar ulang, dan lihat level input."
+    ],
+    [
+      "Pembersih Port Pengisian",
+      "getaran dan suara membantu melepaskan debu, plus saran pembersihan yang aman."
+    ],
+    [
+      "Tes Getaran",
+      "getaran pendek, panjang, dan berpola dengan kekuatan yang dapat diatur pada perangkat yang mendukung."
+    ]
+  ],
+  "fa": [
+    [
+      "Tes Sensor",
+      "akselerometer, giroskop, kompas, dan sidik jari / buka dengan wajah."
+    ],
+    [
+      "Status Baterai",
+      "level, kesehatan, suhu, tegangan, dan tips agar baterai lebih awet."
+    ],
+    [
+      "Info Perangkat Keras",
+      "chipset, inti, RAM, penyimpanan, layar, sensor, dan lainnya."
+    ],
+    [
+      "Cek Root",
+      "memindai tanda-tanda root, bootloader yang tidak terkunci, dan setelan sistem yang diubah."
+    ]
+  ],
+  "fi": [
+    [
+      "Tes Sensor",
+      "akselerometer, giroskop, kompas, dan Face ID / Touch ID."
+    ],
+    [
+      "Status Baterai",
+      "level, status pengisian, dan tips agar baterai lebih awet."
+    ],
+    [
+      "Info Perangkat Keras",
+      "model, RAM, penyimpanan, layar, dan detail sistem."
+    ]
+  ],
+  "privacy_header": "PRIVASI DIUTAMAKAN",
+  "privacy": [
+    "Tanpa perlu mendaftar.",
+    "Berfungsi secara offline.",
+    "Rekaman mikrofon tetap di perangkat Anda dan tidak pernah diunggah."
+  ],
+  "languages": "Tersedia dalam 12 bahasa dan otomatis mengikuti bahasa perangkat Anda.",
+  "note": "Catatan: PhoneVita tidak dapat memperbaiki kerusakan fisik perangkat keras. Jika masalah berlanjut, hubungi pusat servis resmi.",
+  "changelog": "Rilis pertama PhoneVita: 11 alat untuk menguji, membersihkan, dan merawat ponsel Anda."
+}

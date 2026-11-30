@@ -1,0 +1,36 @@
+<ar>
+الإصدار الأول من PhoneVita: إحدى عشرة أداة لفحص هاتفك وتنظيفه والعناية به.
+</ar>
+<de-DE>
+Erste Version von PhoneVita: 11 Tools, um dein Smartphone zu testen, zu reinigen und zu pflegen.
+</de-DE>
+<en-US>
+First release of PhoneVita: 11 tools to test, clean and care for your phone.
+</en-US>
+<es-ES>
+Primera versión de PhoneVita: 11 herramientas para probar, limpiar y cuidar tu móvil.
+</es-ES>
+<fr-FR>
+Première version de PhoneVita : 11 outils pour tester, nettoyer et entretenir votre téléphone.
+</fr-FR>
+<hi-IN>
+PhoneVita का पहला संस्करण: आपके फ़ोन की जाँच, सफ़ाई और देखभाल के लिए 11 टूल।
+</hi-IN>
+<id>
+Rilis pertama PhoneVita: 11 alat untuk menguji, membersihkan, dan merawat ponsel Anda.
+</id>
+<it-IT>
+Prima versione di PhoneVita: 11 strumenti per testare, pulire e curare il tuo telefono.
+</it-IT>
+<ja-JP>
+PhoneVita最初のリリース:スマホのテスト・クリーニング・メンテナンスのための11のツール。
+</ja-JP>
+<pt-BR>
+Primeira versão do PhoneVita: 11 ferramentas para testar, limpar e cuidar do seu celular.
+</pt-BR>
+<ru-RU>
+Первая версия PhoneVita: 11 инструментов для проверки, очистки и ухода за телефоном.
+</ru-RU>
+<tr-TR>
+PhoneVita'nın ilk sürümü: telefonunu test etmen, temizlemen ve bakımını yapman için 11 araç.
+</tr-TR>

@@ -1,0 +1,43 @@
+{
+  "lang_name": "English",
+  "tagline": "Test · Clean · Care",
+  "captions": {
+    "home": "11 tools to test and care for your phone",
+    "speaker": "Push water out of your speaker",
+    "touch": "Find touch and screen problems",
+    "hardware": "Know your hardware",
+    "root": "Is your phone rooted?",
+    "battery": "Keep an eye on your battery",
+    "mic": "Test your microphone",
+    "sensors": "Check every sensor",
+    "pixel": "Revive stuck pixels"
+  },
+  "support_title": "Support",
+  "contact_h": "Contact",
+  "contact_p": "Questions, suggestions or a problem? Write to us and we will get back to you as soon as possible.",
+  "faq_h": "Frequently asked questions",
+  "faq": [
+    ["The speaker cleaner didn't help. What now?", "Turn the volume all the way up, hold the phone with the speaker facing down and run the cleaner 2–3 times. If the sound is still muffled once the phone is dry, the speaker may need service."],
+    ["Can the pixel fixer repair dead pixels?", "It can help with stuck pixels (a dot that stays one color). Fully black dead pixels are a hardware fault that software cannot fix."],
+    ["Why does the app ask for camera and microphone access?", "Only for the camera and microphone tests. Images and recordings stay on your device and are never uploaded."],
+    ["Why can't I see battery health on iPhone?", "iOS does not share battery health with apps. You can see it in Settings > Battery > Battery Health & Charging."],
+    ["The root check shows a warning, but my phone isn't rooted.", "Some checks, such as an unlocked bootloader, are warnings rather than proof of root. Emulators and developer builds can also trigger them."]
+  ],
+  "privacy_link": "Privacy Policy",
+  "support_link": "Support",
+  "privacy_title": "Privacy Policy",
+  "updated": "Last updated: {date}",
+  "privacy": [
+    ["Overview", "PhoneVita (\"the app\") is developed by {developer}. This policy explains how the app handles your information. In short: the app does not collect personal data, does not store anything on servers and does not share data with anyone."],
+    ["Data we collect", "None. The app has no account system, no analytics and no advertising, and it does not send any data over the internet."],
+    ["Camera", "Used only to show the live preview in the Camera Test. No photos or videos are saved."],
+    ["Microphone", "Used only in the Microphone Test to record a short clip that is stored temporarily on your device so you can play it back. It is never uploaded and is replaced by the next test."],
+    ["Biometrics", "Fingerprint and face verification are handled entirely by your operating system. The app only learns whether the verification succeeded."],
+    ["Device information", "Hardware, battery, sensor and security information is read and shown only on your device. It is not stored or transmitted."],
+    ["Third parties", "We do not sell, rent or share any data with third parties."],
+    ["Children", "The app does not knowingly collect data from anyone, including children under 13."],
+    ["Changes", "If this policy changes, we will update this page and the date above."],
+    ["Contact", "If you have any questions about this policy, contact us at {email}."]
+  ],
+  "footer": "© {year} {developer}. All rights reserved."
+}

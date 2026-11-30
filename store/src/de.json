@@ -1,0 +1,82 @@
+{
+  "play_locale": "de-DE",
+  "ios_locale": "de-DE",
+  "name": "PhoneVita: Handy Test & Pflege",
+  "subtitle": "Lautsprecher reinigen & testen",
+  "short": "Lautsprecher-Reiniger, Pixel-Fix, Display- & Sensortest, Akku und Root-Check",
+  "promo": "Wasser im Lautsprecher? Ein hängender Pixel? Teste und pflege Display, Lautsprecher, Kameras, Sensoren und Akku mit 11 einfachen Tools.",
+  "keywords": "lautsprecher reinigen,wasser,toter pixel,displaytest,touchtest,mikrofon,akku,sensor",
+  "intro": "PhoneVita vereint 11 praktische Tools, mit denen du dein Smartphone testen, reinigen und pflegen kannst. Finde heraus, ob Display, Lautsprecher, Mikrofon, Kameras, Sensoren und Akku richtig funktionieren, und erhalte nebenbei hilfreiche Pflegetipps.",
+  "features_header": "DAS BEKOMMST DU",
+  "f": [
+    [
+      "Lautsprecher-Reiniger",
+      "tieffrequente Töne helfen, Wasser und Staub aus dem Lautsprecher zu drücken."
+    ],
+    [
+      "Pixel-Reparatur",
+      "schnelle Farbwechsel können helfen, hängende Pixel wiederzubeleben."
+    ],
+    [
+      "Display-Test",
+      "Touch-Raster, Test auf tote Pixel und Farbverläufe."
+    ],
+    [
+      "Kamera-Test",
+      "Front- und Rückkamera sowie Blitz prüfen, mit Tipps zur Linsenreinigung."
+    ],
+    [
+      "Mikrofon-Test",
+      "kurzen Clip aufnehmen, abspielen und den Eingangspegel sehen."
+    ],
+    [
+      "Ladebuchsen-Reiniger",
+      "Vibration und Ton lösen Staub, dazu Tipps zur sicheren Reinigung."
+    ],
+    [
+      "Vibrations-Test",
+      "kurze, lange und gemusterte Vibrationen, auf unterstützten Geräten mit einstellbarer Stärke."
+    ]
+  ],
+  "fa": [
+    [
+      "Sensor-Test",
+      "Beschleunigungssensor, Gyroskop, Kompass sowie Fingerabdruck / Gesichtsentsperrung."
+    ],
+    [
+      "Akkustatus",
+      "Ladestand, Zustand, Temperatur, Spannung und Tipps für eine längere Akkulaufzeit."
+    ],
+    [
+      "Hardware-Info",
+      "Chipsatz, Kerne, RAM, Speicher, Display, Sensoren und mehr."
+    ],
+    [
+      "Root-Prüfung",
+      "sucht nach Anzeichen für Root, einen entsperrten Bootloader und veränderte Systemeinstellungen."
+    ]
+  ],
+  "fi": [
+    [
+      "Sensor-Test",
+      "Beschleunigungssensor, Gyroskop, Kompass sowie Face ID / Touch ID."
+    ],
+    [
+      "Akkustatus",
+      "Ladestand, Ladezustand und Tipps für eine längere Akkulaufzeit."
+    ],
+    [
+      "Hardware-Info",
+      "Modell, RAM, Speicher, Display und Systemdetails."
+    ]
+  ],
+  "privacy_header": "PRIVATSPHÄRE ZUERST",
+  "privacy": [
+    "Keine Registrierung nötig.",
+    "Funktioniert offline.",
+    "Mikrofonaufnahmen bleiben auf deinem Gerät und werden nie hochgeladen."
+  ],
+  "languages": "In 12 Sprachen verfügbar – die App folgt automatisch der Sprache deines Geräts.",
+  "note": "Hinweis: PhoneVita kann keine physischen Hardwareschäden reparieren. Besteht ein Problem weiter, wende dich an einen autorisierten Kundendienst.",
+  "changelog": "Erste Version von PhoneVita: 11 Tools, um dein Smartphone zu testen, zu reinigen und zu pflegen."
+}

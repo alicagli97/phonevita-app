@@ -1,0 +1,43 @@
+{
+  "lang_name": "Türkçe",
+  "tagline": "Test · Temizlik · Bakım",
+  "captions": {
+    "home": "Telefonun için 11 test ve bakım aracı",
+    "speaker": "Hoparlördeki suyu dışarı at",
+    "touch": "Dokunmatik ve ekran sorunlarını bul",
+    "hardware": "Donanımını tanı",
+    "root": "Telefonun root'lu mu?",
+    "battery": "Pilini takip et",
+    "mic": "Mikrofonunu test et",
+    "sensors": "Tüm sensörleri kontrol et",
+    "pixel": "Takılı pikselleri canlandır"
+  },
+  "support_title": "Destek",
+  "contact_h": "İletişim",
+  "contact_p": "Sorun, öneri ya da bir problem mi var? Bize yazın, en kısa sürede dönüş yapalım.",
+  "faq_h": "Sık sorulan sorular",
+  "faq": [
+    ["Hoparlör temizleyici işe yaramadı, ne yapmalıyım?", "Ses seviyesini sonuna kadar açın, telefonu hoparlör aşağı bakacak şekilde tutun ve temizleyiciyi 2-3 kez çalıştırın. Telefon kuruduktan sonra ses hâlâ boğuksa hoparlörün servise gitmesi gerekebilir."],
+    ["Piksel onarımı ölü pikselleri düzeltir mi?", "Takılı piksellerde (tek renkte kalan nokta) işe yarayabilir. Tamamen siyah ölü pikseller donanım arızasıdır ve yazılımla düzelmez."],
+    ["Uygulama neden kamera ve mikrofon izni istiyor?", "Yalnızca kamera ve mikrofon testleri için. Görüntüler ve kayıtlar cihazınızda kalır, hiçbir yere gönderilmez."],
+    ["iPhone'da pil sağlığını neden göremiyorum?", "iOS pil sağlığı bilgisini uygulamalarla paylaşmaz. Ayarlar > Pil > Pil Sağlığı ve Şarj Etme bölümünden görebilirsiniz."],
+    ["Root kontrolü uyarı veriyor ama telefonum root'lu değil.", "Açık bootloader gibi bazı kontroller root'un kanıtı değil, yalnızca uyarıdır. Emülatörler ve geliştirici sürümleri de bu uyarılara yol açabilir."]
+  ],
+  "privacy_link": "Gizlilik Politikası",
+  "support_link": "Destek",
+  "privacy_title": "Gizlilik Politikası",
+  "updated": "Son güncelleme: {date}",
+  "privacy": [
+    ["Genel bakış", "PhoneVita (\"uygulama\") {developer} tarafından geliştirilmiştir. Bu politika, uygulamanın bilgilerinizi nasıl işlediğini açıklar. Kısaca: uygulama kişisel veri toplamaz, sunucularda hiçbir şey saklamaz ve verileri kimseyle paylaşmaz."],
+    ["Topladığımız veriler", "Hiçbiri. Uygulamada hesap sistemi, analiz aracı veya reklam yoktur ve internet üzerinden hiçbir veri göndermez."],
+    ["Kamera", "Yalnızca Kamera Testi'nde canlı önizlemeyi göstermek için kullanılır. Fotoğraf veya video kaydedilmez."],
+    ["Mikrofon", "Yalnızca Mikrofon Testi'nde, geri dinleyebilmeniz için cihazınızda geçici olarak saklanan kısa bir kayıt almak için kullanılır. Kayıt hiçbir yere yüklenmez ve bir sonraki testte silinir."],
+    ["Biyometrik veriler", "Parmak izi ve yüz doğrulaması tamamen işletim sisteminiz tarafından yapılır. Uygulama yalnızca doğrulamanın başarılı olup olmadığını öğrenir."],
+    ["Cihaz bilgileri", "Donanım, pil, sensör ve güvenlik bilgileri yalnızca cihazınızda okunur ve gösterilir. Saklanmaz ve aktarılmaz."],
+    ["Üçüncü taraflar", "Hiçbir veriyi üçüncü taraflara satmayız, kiralamayız veya paylaşmayız."],
+    ["Çocuklar", "Uygulama, 13 yaşından küçük çocuklar dahil hiç kimseden bilerek veri toplamaz."],
+    ["Değişiklikler", "Bu politika değişirse bu sayfayı ve yukarıdaki tarihi güncelleriz."],
+    ["İletişim", "Bu politikayla ilgili sorularınız için bize {email} adresinden ulaşabilirsiniz."]
+  ],
+  "footer": "© {year} {developer}. Tüm hakları saklıdır."
+}

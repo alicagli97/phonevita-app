@@ -1,0 +1,22 @@
+PhoneVita, telefonunu test etmen, temizlemen ve bakımını yapman için 10 pratik aracı tek uygulamada toplar. Ekranın, hoparlörün, mikrofonun, kameraların, sensörlerin ve pilin düzgün çalışıp çalışmadığını öğren; bu sırada işe yarar bakım ipuçları al.
+
+NELER VAR?
+• Hoparlör Temizleyici: düşük frekanslı seslerle hoparlördeki suyun ve tozun dışarı atılmasına yardımcı olur.
+• Piksel Onarımı: hızlı renk döngüleriyle takılı piksellerin yeniden çalışmasına yardımcı olabilir.
+• Ekran Testi: dokunmatik ızgara, ölü piksel ve renk geçişi testleri.
+• Kamera Testi: ön ve arka kamerayı ve flaşı kontrol et, lens temizleme ipuçlarını gör.
+• Mikrofon Testi: kısa bir kayıt al, geri dinle ve ses seviyesini gör.
+• Şarj Portu Temizleyici: titreşim ve ses tozun gevşemesine yardımcı olur; güvenli temizlik önerileri de var.
+• Titreşim Testi: kısa, uzun ve desenli titreşimler; destekleyen cihazlarda güç ayarı.
+• Sensör Testi: ivmeölçer, jiroskop, pusula ve Face ID / Touch ID.
+• Pil Durumu: seviye, şarj durumu ve pil ömrü için öneriler.
+• Donanım Bilgisi: model, RAM, depolama, ekran ve sistem bilgileri.
+
+GİZLİLİK ÖNCELİKLİ
+• Üyelik gerekmez.
+• İnternetsiz çalışır.
+• Mikrofon kayıtları cihazında kalır, hiçbir yere gönderilmez.
+
+12 dilde kullanılabilir ve cihazının dilini otomatik olarak takip eder.
+
+Not: PhoneVita fiziksel donanım hasarını onaramaz. Sorun devam ederse yetkili bir servise başvur.

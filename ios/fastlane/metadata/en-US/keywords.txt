@@ -1,0 +1,1 @@
+speaker cleaner,water eject,dead pixel,screen test,touch test,mic test,battery,sensor

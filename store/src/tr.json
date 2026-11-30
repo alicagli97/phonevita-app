@@ -1,0 +1,82 @@
+{
+  "play_locale": "tr-TR",
+  "ios_locale": "tr",
+  "name": "PhoneVita: Telefon Bakımı",
+  "subtitle": "Hoparlör temizleyici ve test",
+  "short": "Hoparlör temizleme, ölü piksel onarımı, ekran ve sensör testi, pil ve root testi",
+  "promo": "Hoparlöre su mu kaçtı? Ekranda takılı piksel mi var? Ekranı, hoparlörü, kamerayı, sensörleri ve pili 11 kolay araçla test et ve bakımını yap.",
+  "keywords": "hoparlör temizleme,su atma,ölü piksel,ekran testi,dokunmatik,mikrofon,pil,sensör",
+  "intro": "PhoneVita, telefonunu test etmen, temizlemen ve bakımını yapman için 11 pratik aracı tek uygulamada toplar. Ekranın, hoparlörün, mikrofonun, kameraların, sensörlerin ve pilin düzgün çalışıp çalışmadığını öğren; bu sırada işe yarar bakım ipuçları al.",
+  "features_header": "NELER VAR?",
+  "f": [
+    [
+      "Hoparlör Temizleyici",
+      "düşük frekanslı seslerle hoparlördeki suyun ve tozun dışarı atılmasına yardımcı olur."
+    ],
+    [
+      "Piksel Onarımı",
+      "hızlı renk döngüleriyle takılı piksellerin yeniden çalışmasına yardımcı olabilir."
+    ],
+    [
+      "Ekran Testi",
+      "dokunmatik ızgara, ölü piksel ve renk geçişi testleri."
+    ],
+    [
+      "Kamera Testi",
+      "ön ve arka kamerayı ve flaşı kontrol et, lens temizleme ipuçlarını gör."
+    ],
+    [
+      "Mikrofon Testi",
+      "kısa bir kayıt al, geri dinle ve ses seviyesini gör."
+    ],
+    [
+      "Şarj Portu Temizleyici",
+      "titreşim ve ses tozun gevşemesine yardımcı olur; güvenli temizlik önerileri de var."
+    ],
+    [
+      "Titreşim Testi",
+      "kısa, uzun ve desenli titreşimler; destekleyen cihazlarda güç ayarı."
+    ]
+  ],
+  "fa": [
+    [
+      "Sensör Testi",
+      "ivmeölçer, jiroskop, pusula ve parmak izi / yüz tanıma."
+    ],
+    [
+      "Pil Durumu",
+      "seviye, pil sağlığı, sıcaklık, voltaj ve pil ömrü için öneriler."
+    ],
+    [
+      "Donanım Bilgisi",
+      "yonga seti, çekirdek sayısı, RAM, depolama, ekran, sensörler ve daha fazlası."
+    ],
+    [
+      "Root Kontrolü",
+      "root, açık bootloader ve değiştirilmiş sistem ayarı belirtilerini tarar."
+    ]
+  ],
+  "fi": [
+    [
+      "Sensör Testi",
+      "ivmeölçer, jiroskop, pusula ve Face ID / Touch ID."
+    ],
+    [
+      "Pil Durumu",
+      "seviye, şarj durumu ve pil ömrü için öneriler."
+    ],
+    [
+      "Donanım Bilgisi",
+      "model, RAM, depolama, ekran ve sistem bilgileri."
+    ]
+  ],
+  "privacy_header": "GİZLİLİK ÖNCELİKLİ",
+  "privacy": [
+    "Üyelik gerekmez.",
+    "İnternetsiz çalışır.",
+    "Mikrofon kayıtları cihazında kalır, hiçbir yere gönderilmez."
+  ],
+  "languages": "12 dilde kullanılabilir ve cihazının dilini otomatik olarak takip eder.",
+  "note": "Not: PhoneVita fiziksel donanım hasarını onaramaz. Sorun devam ederse yetkili bir servise başvur.",
+  "changelog": "PhoneVita'nın ilk sürümü: telefonunu test etmen, temizlemen ve bakımını yapman için 11 araç."
+}

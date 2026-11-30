@@ -1,0 +1,43 @@
+{
+  "lang_name": "Français",
+  "tagline": "Tester · Nettoyer · Entretenir",
+  "captions": {
+    "home": "11 outils pour tester et entretenir votre téléphone",
+    "speaker": "Chassez l'eau du haut-parleur",
+    "touch": "Repérez les problèmes d'écran tactile",
+    "hardware": "Connaissez votre matériel",
+    "root": "Votre téléphone est-il rooté ?",
+    "battery": "Surveillez votre batterie",
+    "mic": "Testez votre micro",
+    "sensors": "Vérifiez chaque capteur",
+    "pixel": "Réveillez les pixels bloqués"
+  },
+  "support_title": "Assistance",
+  "contact_h": "Contact",
+  "contact_p": "Une question, une suggestion ou un problème ? Écrivez-nous, nous vous répondrons au plus vite.",
+  "faq_h": "Questions fréquentes",
+  "faq": [
+    ["Le nettoyeur de haut-parleur n'a pas aidé. Que faire ?", "Montez le volume au maximum, tenez le téléphone haut-parleur vers le bas et lancez le nettoyeur 2 à 3 fois. Si le son reste étouffé une fois le téléphone sec, le haut-parleur a peut-être besoin d'une réparation."],
+    ["Le réparateur de pixels peut-il réparer les pixels morts ?", "Il peut aider pour les pixels bloqués (un point qui reste d'une couleur). Les pixels morts entièrement noirs sont une panne matérielle qu'un logiciel ne peut pas réparer."],
+    ["Pourquoi l'app demande-t-elle l'accès à la caméra et au micro ?", "Uniquement pour les tests de caméra et de micro. Les images et enregistrements restent sur votre appareil et ne sont jamais envoyés."],
+    ["Pourquoi je ne vois pas la santé de la batterie sur iPhone ?", "iOS ne partage pas la santé de la batterie avec les apps. Vous la trouverez dans Réglages > Batterie > État et charge de la batterie."],
+    ["La vérification root affiche une alerte, mais mon téléphone n'est pas rooté.", "Certaines vérifications, comme un bootloader déverrouillé, sont des alertes et non une preuve de root. Les émulateurs et les versions de développement peuvent aussi les déclencher."]
+  ],
+  "privacy_link": "Politique de confidentialité",
+  "support_link": "Assistance",
+  "privacy_title": "Politique de confidentialité",
+  "updated": "Dernière mise à jour : {date}",
+  "privacy": [
+    ["Présentation", "PhoneVita (« l'app ») est développée par {developer}. Cette politique explique comment l'app traite vos informations. En bref : l'app ne collecte aucune donnée personnelle, ne stocke rien sur des serveurs et ne partage aucune donnée."],
+    ["Données collectées", "Aucune. L'app n'a ni système de compte, ni outil d'analyse, ni publicité, et n'envoie aucune donnée sur Internet."],
+    ["Caméra", "Utilisée uniquement pour afficher l'aperçu en direct dans le test de l'appareil photo. Aucune photo ni vidéo n'est enregistrée."],
+    ["Micro", "Utilisé uniquement dans le test du micro pour enregistrer un court extrait, stocké temporairement sur votre appareil afin que vous puissiez le réécouter. Il n'est jamais envoyé et est remplacé lors du test suivant."],
+    ["Biométrie", "La vérification par empreinte ou par visage est entièrement gérée par votre système d'exploitation. L'app sait seulement si la vérification a réussi."],
+    ["Informations sur l'appareil", "Les informations sur le matériel, la batterie, les capteurs et la sécurité sont lues et affichées uniquement sur votre appareil. Elles ne sont ni stockées ni transmises."],
+    ["Tiers", "Nous ne vendons, ne louons et ne partageons aucune donnée avec des tiers."],
+    ["Enfants", "L'app ne collecte sciemment aucune donnée de qui que ce soit, y compris des enfants de moins de 13 ans."],
+    ["Modifications", "Si cette politique change, nous mettrons à jour cette page et la date ci-dessus."],
+    ["Contact", "Pour toute question sur cette politique, contactez-nous à {email}."]
+  ],
+  "footer": "© {year} {developer}. Tous droits réservés."
+}

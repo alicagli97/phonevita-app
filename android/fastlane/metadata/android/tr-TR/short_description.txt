@@ -1,0 +1,1 @@
+Hoparlör temizleme, ölü piksel onarımı, ekran ve sensör testi, pil ve root testi

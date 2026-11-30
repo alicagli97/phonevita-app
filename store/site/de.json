@@ -1,0 +1,43 @@
+{
+  "lang_name": "Deutsch",
+  "tagline": "Testen · Reinigen · Pflegen",
+  "captions": {
+    "home": "11 Tools zum Testen und Pflegen deines Handys",
+    "speaker": "Wasser aus dem Lautsprecher entfernen",
+    "touch": "Touch- und Displayfehler finden",
+    "hardware": "Kenne deine Hardware",
+    "root": "Ist dein Handy gerootet?",
+    "battery": "Behalte deinen Akku im Blick",
+    "mic": "Teste dein Mikrofon",
+    "sensors": "Prüfe jeden Sensor",
+    "pixel": "Hängende Pixel wiederbeleben"
+  },
+  "support_title": "Support",
+  "contact_h": "Kontakt",
+  "contact_p": "Fragen, Vorschläge oder ein Problem? Schreib uns, wir melden uns so schnell wie möglich.",
+  "faq_h": "Häufige Fragen",
+  "faq": [
+    ["Der Lautsprecher-Reiniger hat nicht geholfen. Was nun?", "Stelle die Lautstärke ganz hoch, halte das Telefon mit dem Lautsprecher nach unten und starte den Reiniger 2–3 Mal. Klingt der Ton nach dem Trocknen weiterhin dumpf, muss der Lautsprecher eventuell repariert werden."],
+    ["Kann die Pixel-Reparatur tote Pixel reparieren?", "Sie kann bei hängenden Pixeln helfen (ein Punkt, der eine Farbe behält). Komplett schwarze tote Pixel sind ein Hardwaredefekt, den Software nicht beheben kann."],
+    ["Warum fragt die App nach Kamera- und Mikrofonzugriff?", "Nur für den Kamera- und den Mikrofontest. Bilder und Aufnahmen bleiben auf deinem Gerät und werden nie hochgeladen."],
+    ["Warum sehe ich auf dem iPhone keinen Akkuzustand?", "iOS gibt den Akkuzustand nicht an Apps weiter. Du findest ihn unter Einstellungen > Batterie > Batteriezustand & Laden."],
+    ["Die Root-Prüfung zeigt eine Warnung, aber mein Handy ist nicht gerootet.", "Manche Prüfungen, etwa ein entsperrter Bootloader, sind Warnungen und kein Beweis für Root. Auch Emulatoren und Entwickler-Builds können sie auslösen."]
+  ],
+  "privacy_link": "Datenschutzerklärung",
+  "support_link": "Support",
+  "privacy_title": "Datenschutzerklärung",
+  "updated": "Zuletzt aktualisiert: {date}",
+  "privacy": [
+    ["Überblick", "PhoneVita („die App“) wird von {developer} entwickelt. Diese Erklärung beschreibt, wie die App mit deinen Informationen umgeht. Kurz gesagt: Die App erhebt keine personenbezogenen Daten, speichert nichts auf Servern und gibt keine Daten weiter."],
+    ["Welche Daten wir erheben", "Keine. Die App hat kein Kontosystem, keine Analyse und keine Werbung und sendet keine Daten über das Internet."],
+    ["Kamera", "Wird nur verwendet, um im Kamera-Test die Live-Vorschau anzuzeigen. Es werden keine Fotos oder Videos gespeichert."],
+    ["Mikrofon", "Wird nur im Mikrofon-Test verwendet, um einen kurzen Clip aufzunehmen, der vorübergehend auf deinem Gerät gespeichert wird, damit du ihn abspielen kannst. Er wird nie hochgeladen und beim nächsten Test ersetzt."],
+    ["Biometrie", "Fingerabdruck- und Gesichtsprüfung werden vollständig vom Betriebssystem durchgeführt. Die App erfährt nur, ob die Prüfung erfolgreich war."],
+    ["Geräteinformationen", "Hardware-, Akku-, Sensor- und Sicherheitsinformationen werden nur auf deinem Gerät gelesen und angezeigt. Sie werden weder gespeichert noch übertragen."],
+    ["Dritte", "Wir verkaufen, vermieten oder teilen keine Daten mit Dritten."],
+    ["Kinder", "Die App erhebt wissentlich keine Daten von irgendjemandem, auch nicht von Kindern unter 13 Jahren."],
+    ["Änderungen", "Wenn sich diese Erklärung ändert, aktualisieren wir diese Seite und das obige Datum."],
+    ["Kontakt", "Bei Fragen zu dieser Erklärung erreichst du uns unter {email}."]
+  ],
+  "footer": "© {year} {developer}. Alle Rechte vorbehalten."
+}

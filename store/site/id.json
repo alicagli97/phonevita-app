@@ -1,0 +1,43 @@
+{
+  "lang_name": "Bahasa Indonesia",
+  "tagline": "Uji · Bersihkan · Rawat",
+  "captions": {
+    "home": "11 alat untuk menguji dan merawat ponsel Anda",
+    "speaker": "Keluarkan air dari speaker",
+    "touch": "Temukan masalah layar dan sentuhan",
+    "hardware": "Kenali perangkat keras Anda",
+    "root": "Apakah ponsel Anda di-root?",
+    "battery": "Pantau kondisi baterai",
+    "mic": "Uji mikrofon Anda",
+    "sensors": "Periksa setiap sensor",
+    "pixel": "Hidupkan kembali piksel macet"
+  },
+  "support_title": "Dukungan",
+  "contact_h": "Kontak",
+  "contact_p": "Ada pertanyaan, saran, atau masalah? Kirimi kami pesan dan kami akan membalas secepatnya.",
+  "faq_h": "Pertanyaan umum",
+  "faq": [
+    ["Pembersih speaker tidak membantu. Lalu bagaimana?", "Naikkan volume maksimal, pegang ponsel dengan speaker menghadap ke bawah, lalu jalankan pembersih 2–3 kali. Jika suara masih teredam setelah ponsel kering, speaker mungkin perlu diservis."],
+    ["Apakah perbaikan piksel bisa memperbaiki piksel mati?", "Fitur ini dapat membantu piksel macet (titik yang tetap satu warna). Piksel mati yang hitam total adalah kerusakan perangkat keras yang tidak bisa diperbaiki perangkat lunak."],
+    ["Mengapa aplikasi meminta akses kamera dan mikrofon?", "Hanya untuk tes kamera dan mikrofon. Gambar dan rekaman tetap di perangkat Anda dan tidak pernah diunggah."],
+    ["Mengapa kesehatan baterai tidak terlihat di iPhone?", "iOS tidak membagikan kesehatan baterai kepada aplikasi. Anda dapat melihatnya di Pengaturan > Baterai > Kesehatan & Pengisian Baterai."],
+    ["Cek root menampilkan peringatan, padahal ponsel saya tidak di-root.", "Beberapa pemeriksaan, seperti bootloader yang tidak terkunci, hanyalah peringatan dan bukan bukti root. Emulator dan build pengembang juga dapat memicunya."]
+  ],
+  "privacy_link": "Kebijakan Privasi",
+  "support_link": "Dukungan",
+  "privacy_title": "Kebijakan Privasi",
+  "updated": "Terakhir diperbarui: {date}",
+  "privacy": [
+    ["Ringkasan", "PhoneVita (\"aplikasi\") dikembangkan oleh {developer}. Kebijakan ini menjelaskan cara aplikasi menangani informasi Anda. Singkatnya: aplikasi tidak mengumpulkan data pribadi, tidak menyimpan apa pun di server, dan tidak membagikan data kepada siapa pun."],
+    ["Data yang kami kumpulkan", "Tidak ada. Aplikasi tidak memiliki sistem akun, analitik, maupun iklan, dan tidak mengirim data apa pun melalui internet."],
+    ["Kamera", "Hanya digunakan untuk menampilkan pratinjau langsung pada Tes Kamera. Tidak ada foto atau video yang disimpan."],
+    ["Mikrofon", "Hanya digunakan pada Tes Mikrofon untuk merekam klip singkat yang disimpan sementara di perangkat agar dapat Anda putar ulang. Rekaman tidak pernah diunggah dan diganti pada tes berikutnya."],
+    ["Biometrik", "Verifikasi sidik jari dan wajah sepenuhnya ditangani oleh sistem operasi. Aplikasi hanya mengetahui apakah verifikasi berhasil."],
+    ["Informasi perangkat", "Informasi perangkat keras, baterai, sensor, dan keamanan hanya dibaca dan ditampilkan di perangkat Anda. Informasi ini tidak disimpan atau dikirim."],
+    ["Pihak ketiga", "Kami tidak menjual, menyewakan, atau membagikan data apa pun kepada pihak ketiga."],
+    ["Anak-anak", "Aplikasi tidak dengan sengaja mengumpulkan data dari siapa pun, termasuk anak-anak di bawah 13 tahun."],
+    ["Perubahan", "Jika kebijakan ini berubah, kami akan memperbarui halaman ini dan tanggal di atas."],
+    ["Kontak", "Jika ada pertanyaan tentang kebijakan ini, hubungi kami di {email}."]
+  ],
+  "footer": "© {year} {developer}. Hak cipta dilindungi undang-undang."
+}

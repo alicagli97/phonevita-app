@@ -1,0 +1,43 @@
+{
+  "lang_name": "Português",
+  "tagline": "Teste · Limpe · Cuide",
+  "captions": {
+    "home": "11 ferramentas para testar e cuidar do celular",
+    "speaker": "Tire a água do alto-falante",
+    "touch": "Encontre falhas de toque e tela",
+    "hardware": "Conheça seu hardware",
+    "root": "Seu celular tem root?",
+    "battery": "Fique de olho na bateria",
+    "mic": "Teste seu microfone",
+    "sensors": "Verifique cada sensor",
+    "pixel": "Reative pixels travados"
+  },
+  "support_title": "Suporte",
+  "contact_h": "Contato",
+  "contact_p": "Dúvidas, sugestões ou algum problema? Escreva para nós e responderemos o quanto antes.",
+  "faq_h": "Perguntas frequentes",
+  "faq": [
+    ["O limpador de alto-falante não ajudou. E agora?", "Aumente o volume ao máximo, segure o celular com o alto-falante para baixo e rode o limpador 2 ou 3 vezes. Se o som continuar abafado depois que o celular secar, o alto-falante pode precisar de assistência."],
+    ["O reparo de pixels conserta pixels mortos?", "Pode ajudar com pixels travados (um ponto que fica em uma cor). Pixels mortos totalmente pretos são defeito de hardware que o software não consegue corrigir."],
+    ["Por que o app pede acesso à câmera e ao microfone?", "Apenas para os testes de câmera e microfone. Imagens e gravações ficam no seu aparelho e nunca são enviadas."],
+    ["Por que não vejo a saúde da bateria no iPhone?", "O iOS não compartilha a saúde da bateria com apps. Você pode vê-la em Ajustes > Bateria > Saúde e Carregamento da Bateria."],
+    ["A verificação de root mostra um aviso, mas meu celular não tem root.", "Algumas verificações, como o bootloader desbloqueado, são avisos e não provas de root. Emuladores e versões de desenvolvedor também podem ativá-las."]
+  ],
+  "privacy_link": "Política de Privacidade",
+  "support_link": "Suporte",
+  "privacy_title": "Política de Privacidade",
+  "updated": "Última atualização: {date}",
+  "privacy": [
+    ["Visão geral", "O PhoneVita (\"o app\") é desenvolvido por {developer}. Esta política explica como o app trata suas informações. Em resumo: o app não coleta dados pessoais, não armazena nada em servidores e não compartilha dados com ninguém."],
+    ["Dados que coletamos", "Nenhum. O app não tem sistema de contas, ferramentas de análise nem publicidade e não envia dados pela internet."],
+    ["Câmera", "Usada apenas para mostrar a prévia ao vivo no teste de câmera. Nenhuma foto ou vídeo é salvo."],
+    ["Microfone", "Usado apenas no teste de microfone para gravar um trecho curto, armazenado temporariamente no seu aparelho para que você possa ouvi-lo. Ele nunca é enviado e é substituído no próximo teste."],
+    ["Biometria", "A verificação por digital e rosto é feita inteiramente pelo sistema operacional. O app só sabe se a verificação deu certo."],
+    ["Informações do aparelho", "As informações de hardware, bateria, sensores e segurança são lidas e exibidas apenas no seu aparelho. Elas não são armazenadas nem transmitidas."],
+    ["Terceiros", "Não vendemos, alugamos nem compartilhamos dados com terceiros."],
+    ["Crianças", "O app não coleta intencionalmente dados de ninguém, incluindo crianças menores de 13 anos."],
+    ["Alterações", "Se esta política mudar, atualizaremos esta página e a data acima."],
+    ["Contato", "Em caso de dúvidas sobre esta política, fale conosco em {email}."]
+  ],
+  "footer": "© {year} {developer}. Todos os direitos reservados."
+}

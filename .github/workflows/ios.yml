@@ -1,0 +1,153 @@
+# iOS derlemesi ve App Store Connect'e (TestFlight) yükleme — Mac gerekmeden.
+#
+# Xcode yalnızca macOS'ta çalışıyor, geliştirme makinesi Windows. Bu iş akışı
+# GitHub'ın macOS makinesinde derliyor.
+#
+# İki kip:
+#   dogrula -> imzasız derleme; kod iOS'ta derleniyor mu diye bakar, sır gerektirmez
+#   yukle   -> imzalı derleme + App Store Connect'e gönderim
+#
+# Gerekli depo sırları (yalnızca "yukle" kipi için):
+#   IOS_SERTIFIKA_P12     base64 kodlanmış Apple Distribution sertifikası (.p12)
+#   IOS_SERTIFIKA_SIFRE   .p12 dosyasının şifresi
+#   APPSTORE_KEY_ID       App Store Connect API anahtar kimliği
+#   APPSTORE_ISSUER_ID    App Store Connect yayıncı (issuer) kimliği
+#   APPSTORE_KEY_P8       .p8 anahtarının içeriği
+#
+# Provisioning profile sır olarak saklanmaz: "PhoneVita App Store" adlı profil
+# her çalışmada App Store Connect API ile Apple'dan indirilir.
+name: iOS
+
+on:
+  workflow_dispatch:
+    inputs:
+      kip:
+        description: "dogrula (imzasız derleme) veya yukle (App Store Connect)"
+        type: choice
+        options: [dogrula, yukle]
+        default: dogrula
+      build_numarasi:
+        description: "CFBundleVersion (boş bırakılırsa çalışma numarası kullanılır)"
+        required: false
+        default: ""
+
+env:
+  PROFIL_ADI: "PhoneVita App Store"
+
+jobs:
+  derle:
+    runs-on: macos-26
+    timeout-minutes: 60
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # Apple, eski SDK'larla derlenmiş yüklemeleri kabul etmiyor; makinedeki
+      # en yeni Xcode seçilir
+      - name: En yeni Xcode'u seç
+        run: |
+          EN_YENI=$(ls -d /Applications/Xcode*.app | sort -V | tail -1)
+          sudo xcode-select -s "$EN_YENI"
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Bağımlılıklar
+        run: flutter pub get
+
+      - name: Kod denetimi ve testler
+        run: |
+          flutter analyze
+          flutter test
+
+      # --- İmzasız doğrulama -------------------------------------------------
+      - name: İmzasız derleme
+        if: inputs.kip == 'dogrula'
+        run: flutter build ios --release --no-codesign
+
+      # --- İmzalı derleme ve yükleme ----------------------------------------
+      - name: Sertifikayı kur
+        if: inputs.kip == 'yukle'
+        env:
+          SERTIFIKA: ${{ secrets.IOS_SERTIFIKA_P12 }}
+          SERTIFIKA_SIFRE: ${{ secrets.IOS_SERTIFIKA_SIFRE }}
+        run: |
+          if [ -z "$SERTIFIKA" ]; then echo "::error::IOS_SERTIFIKA_P12 tanımlı değil"; exit 1; fi
+          ZINCIR="$RUNNER_TEMP/imza.keychain-db"
+          ZINCIR_SIFRE="$(openssl rand -base64 24)"
+          security create-keychain -p "$ZINCIR_SIFRE" "$ZINCIR"
+          security set-keychain-settings -lut 3600 "$ZINCIR"
+          security unlock-keychain -p "$ZINCIR_SIFRE" "$ZINCIR"
+          echo "$SERTIFIKA" | base64 --decode > "$RUNNER_TEMP/sertifika.p12"
+          security import "$RUNNER_TEMP/sertifika.p12" -k "$ZINCIR" \
+            -P "$SERTIFIKA_SIFRE" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple: \
+            -k "$ZINCIR_SIFRE" "$ZINCIR" > /dev/null
+          security list-keychain -d user -s "$ZINCIR" login.keychain-db
+          rm -f "$RUNNER_TEMP/sertifika.p12"
+
+      - name: Provisioning profile'ı Apple'dan indir
+        if: inputs.kip == 'yukle'
+        env:
+          ANAHTAR_KIMLIGI: ${{ secrets.APPSTORE_KEY_ID }}
+          YAYINCI: ${{ secrets.APPSTORE_ISSUER_ID }}
+          ANAHTAR: ${{ secrets.APPSTORE_KEY_P8 }}
+        run: |
+          python3 -m pip install --quiet --break-system-packages pyjwt cryptography requests
+          python3 - <<'PY'
+          import os, time, base64, pathlib, jwt, requests
+          token = jwt.encode(
+              {"iss": os.environ["YAYINCI"], "iat": int(time.time()),
+               "exp": int(time.time()) + 1200, "aud": "appstoreconnect-v1"},
+              os.environ["ANAHTAR"], algorithm="ES256",
+              headers={"kid": os.environ["ANAHTAR_KIMLIGI"], "typ": "JWT"})
+          r = requests.get("https://api.appstoreconnect.apple.com/v1/profiles",
+                           params={"filter[name]": os.environ["PROFIL_ADI"],
+                                   "filter[profileState]": "ACTIVE"},
+                           headers={"Authorization": f"Bearer {token}"}, timeout=60)
+          r.raise_for_status()
+          data = r.json()["data"]
+          if not data:
+              raise SystemExit(f"'{os.environ['PROFIL_ADI']}' adlı etkin profil bulunamadı")
+          content = base64.b64decode(data[0]["attributes"]["profileContent"])
+          d = pathlib.Path.home() / "Library/MobileDevice/Provisioning Profiles"
+          d.mkdir(parents=True, exist_ok=True)
+          (d / "phonevita.mobileprovision").write_bytes(content)
+          print("profil indirildi:", data[0]["attributes"]["name"])
+          PY
+
+      - name: IPA üret
+        if: inputs.kip == 'yukle'
+        run: |
+          BUILD="${{ inputs.build_numarasi }}"
+          [ -z "$BUILD" ] && BUILD="${{ github.run_number }}"
+          flutter build ipa --release --build-number="$BUILD" \
+            --export-options-plist=ios/ExportOptions.plist
+
+      - name: App Store Connect'e gönder
+        if: inputs.kip == 'yukle'
+        env:
+          ANAHTAR_KIMLIGI: ${{ secrets.APPSTORE_KEY_ID }}
+          YAYINCI: ${{ secrets.APPSTORE_ISSUER_ID }}
+          ANAHTAR: ${{ secrets.APPSTORE_KEY_P8 }}
+        run: |
+          mkdir -p "$HOME/private_keys"
+          printf '%s' "$ANAHTAR" > "$HOME/private_keys/AuthKey_${ANAHTAR_KIMLIGI}.p8"
+          IPA=$(find build/ios/ipa -name "*.ipa" | head -1)
+          echo "gönderilen: $IPA"
+          xcrun altool --upload-app -f "$IPA" -t ios \
+            --apiKey "$ANAHTAR_KIMLIGI" --apiIssuer "$YAYINCI"
+          rm -f "$HOME/private_keys"/*.p8
+
+      - name: Derleme çıktısını sakla
+        if: always() && inputs.kip == 'yukle'
+        uses: actions/upload-artifact@v4
+        with:
+          name: phonevita-ipa
+          path: build/ios/ipa/*.ipa
+          if-no-files-found: ignore
+          retention-days: 7

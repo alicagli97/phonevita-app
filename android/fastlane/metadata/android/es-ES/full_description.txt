@@ -1,0 +1,23 @@
+PhoneVita reúne 11 herramientas prácticas para probar, limpiar y cuidar tu móvil en un solo lugar. Descubre si la pantalla, los altavoces, el micrófono, las cámaras, los sensores y la batería funcionan bien, y recibe consejos útiles de mantenimiento.
+
+QUÉ INCLUYE
+• Limpiador de altavoz: reproduce tonos de baja frecuencia que ayudan a expulsar el agua y el polvo del altavoz.
+• Reparar píxeles: ciclos de color rápidos que pueden ayudar a reactivar píxeles atascados.
+• Prueba de pantalla: cuadrícula táctil, prueba de píxeles muertos y degradados de color.
+• Prueba de cámara: comprueba la cámara frontal y trasera y el flash, con consejos para limpiar la lente.
+• Prueba de micrófono: graba un clip corto, escúchalo y mira el nivel de entrada.
+• Limpiador del puerto de carga: la vibración y el sonido ayudan a soltar el polvo, con consejos de limpieza segura.
+• Prueba de vibración: vibraciones cortas, largas y con patrones, con intensidad ajustable en dispositivos compatibles.
+• Prueba de sensores: acelerómetro, giroscopio, brújula y huella / desbloqueo facial.
+• Estado de la batería: nivel, salud, temperatura, voltaje y consejos para que dure más.
+• Info del hardware: chipset, núcleos, RAM, almacenamiento, pantalla, sensores y más.
+• Comprobar root: busca señales de root, bootloader desbloqueado y ajustes del sistema modificados.
+
+TU PRIVACIDAD, PRIMERO
+• Sin registro.
+• Funciona sin conexión.
+• Las grabaciones del micrófono se quedan en tu dispositivo y nunca se suben.
+
+Disponible en 12 idiomas y sigue automáticamente el idioma de tu dispositivo.
+
+Nota: PhoneVita no puede reparar daños físicos del hardware. Si el problema continúa, acude a un servicio técnico autorizado.

@@ -1,0 +1,1 @@
+limpiar altavoz,expulsar agua,pixel muerto,test pantalla,tactil,microfono,bateria,sensor

@@ -1,0 +1,82 @@
+{
+  "play_locale": "it-IT",
+  "ios_locale": "it",
+  "name": "PhoneVita: test e pulizia",
+  "subtitle": "Pulisci altoparlante e testa",
+  "short": "Pulizia altoparlante, pixel bloccati, test schermo e sensori, batteria e root.",
+  "promo": "Acqua nell'altoparlante? Un pixel bloccato? Testa e cura schermo, altoparlanti, fotocamere, sensori e batteria con 11 strumenti semplici.",
+  "keywords": "pulizia altoparlante,acqua,pixel morti,test schermo,touch,microfono,batteria,sensori",
+  "intro": "PhoneVita riunisce 11 strumenti pratici per testare, pulire e prenderti cura del telefono. Scopri se schermo, altoparlanti, microfono, fotocamere, sensori e batteria funzionano correttamente e ricevi utili consigli di manutenzione.",
+  "features_header": "COSA TROVI",
+  "f": [
+    [
+      "Pulizia altoparlante",
+      "toni a bassa frequenza che aiutano a espellere acqua e polvere dall'altoparlante."
+    ],
+    [
+      "Riparazione pixel",
+      "rapidi cicli di colore che possono aiutare a riattivare i pixel bloccati."
+    ],
+    [
+      "Test dello schermo",
+      "griglia touch, test dei pixel morti e sfumature di colore."
+    ],
+    [
+      "Test fotocamera",
+      "controlla fotocamera anteriore e posteriore e flash, con consigli per pulire la lente."
+    ],
+    [
+      "Test microfono",
+      "registra una breve clip, riascoltala e guarda il livello in ingresso."
+    ],
+    [
+      "Pulizia porta di ricarica",
+      "vibrazione e suono aiutano a staccare la polvere, con consigli per una pulizia sicura."
+    ],
+    [
+      "Test vibrazione",
+      "vibrazioni brevi, lunghe e a schema, con intensità regolabile sui dispositivi compatibili."
+    ]
+  ],
+  "fa": [
+    [
+      "Test sensori",
+      "accelerometro, giroscopio, bussola e impronta / sblocco col volto."
+    ],
+    [
+      "Stato batteria",
+      "livello, salute, temperatura, tensione e consigli per una batteria più duratura."
+    ],
+    [
+      "Info hardware",
+      "chipset, core, RAM, memoria, schermo, sensori e altro."
+    ],
+    [
+      "Controllo root",
+      "cerca segni di root, bootloader sbloccato e impostazioni di sistema modificate."
+    ]
+  ],
+  "fi": [
+    [
+      "Test sensori",
+      "accelerometro, giroscopio, bussola e Face ID / Touch ID."
+    ],
+    [
+      "Stato batteria",
+      "livello, stato di ricarica e consigli per una batteria più duratura."
+    ],
+    [
+      "Info hardware",
+      "modello, RAM, memoria, schermo e dettagli di sistema."
+    ]
+  ],
+  "privacy_header": "PRIVACY AL PRIMO POSTO",
+  "privacy": [
+    "Nessuna registrazione richiesta.",
+    "Funziona offline.",
+    "Le registrazioni del microfono restano sul dispositivo e non vengono mai caricate."
+  ],
+  "languages": "Disponibile in 12 lingue, segue automaticamente la lingua del dispositivo.",
+  "note": "Nota: PhoneVita non può riparare danni fisici all'hardware. Se il problema persiste, rivolgiti a un centro assistenza autorizzato.",
+  "changelog": "Prima versione di PhoneVita: 11 strumenti per testare, pulire e curare il tuo telefono."
+}

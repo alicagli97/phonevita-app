@@ -1,0 +1,43 @@
+{
+  "lang_name": "Español",
+  "tagline": "Prueba · Limpia · Cuida",
+  "captions": {
+    "home": "11 herramientas para probar y cuidar tu móvil",
+    "speaker": "Expulsa el agua del altavoz",
+    "touch": "Detecta fallos táctiles y de pantalla",
+    "hardware": "Conoce tu hardware",
+    "root": "¿Tu móvil está rooteado?",
+    "battery": "Vigila tu batería",
+    "mic": "Prueba tu micrófono",
+    "sensors": "Comprueba cada sensor",
+    "pixel": "Reactiva píxeles atascados"
+  },
+  "support_title": "Soporte",
+  "contact_h": "Contacto",
+  "contact_p": "¿Dudas, sugerencias o algún problema? Escríbenos y te responderemos lo antes posible.",
+  "faq_h": "Preguntas frecuentes",
+  "faq": [
+    ["El limpiador de altavoz no ha funcionado. ¿Qué hago?", "Sube el volumen al máximo, sujeta el teléfono con el altavoz hacia abajo y ejecuta el limpiador 2 o 3 veces. Si el sonido sigue apagado cuando el teléfono esté seco, puede que el altavoz necesite reparación."],
+    ["¿Puede la reparación de píxeles arreglar píxeles muertos?", "Puede ayudar con píxeles atascados (un punto que se queda en un color). Los píxeles muertos totalmente negros son un fallo de hardware que el software no puede arreglar."],
+    ["¿Por qué la app pide acceso a la cámara y al micrófono?", "Solo para las pruebas de cámara y micrófono. Las imágenes y grabaciones se quedan en tu dispositivo y nunca se suben."],
+    ["¿Por qué no veo la salud de la batería en el iPhone?", "iOS no comparte la salud de la batería con las apps. Puedes verla en Ajustes > Batería > Salud y carga de la batería."],
+    ["La comprobación de root muestra un aviso, pero mi móvil no está rooteado.", "Algunas comprobaciones, como el bootloader desbloqueado, son avisos y no una prueba de root. Los emuladores y las versiones de desarrollo también pueden activarlas."]
+  ],
+  "privacy_link": "Política de privacidad",
+  "support_link": "Soporte",
+  "privacy_title": "Política de privacidad",
+  "updated": "Última actualización: {date}",
+  "privacy": [
+    ["Resumen", "PhoneVita (\"la app\") ha sido desarrollada por {developer}. Esta política explica cómo trata la app tu información. En resumen: la app no recopila datos personales, no guarda nada en servidores y no comparte datos con nadie."],
+    ["Datos que recopilamos", "Ninguno. La app no tiene sistema de cuentas, analíticas ni publicidad, y no envía datos por internet."],
+    ["Cámara", "Se usa solo para mostrar la vista previa en directo en la prueba de cámara. No se guardan fotos ni vídeos."],
+    ["Micrófono", "Se usa solo en la prueba de micrófono para grabar un clip corto que se guarda temporalmente en tu dispositivo para que puedas escucharlo. Nunca se sube y se reemplaza en la siguiente prueba."],
+    ["Biometría", "La verificación de huella y rostro la realiza por completo tu sistema operativo. La app solo sabe si la verificación ha tenido éxito."],
+    ["Información del dispositivo", "La información de hardware, batería, sensores y seguridad se lee y se muestra solo en tu dispositivo. No se guarda ni se transmite."],
+    ["Terceros", "No vendemos, alquilamos ni compartimos datos con terceros."],
+    ["Menores", "La app no recopila a sabiendas datos de nadie, incluidos los menores de 13 años."],
+    ["Cambios", "Si esta política cambia, actualizaremos esta página y la fecha indicada arriba."],
+    ["Contacto", "Si tienes preguntas sobre esta política, escríbenos a {email}."]
+  ],
+  "footer": "© {year} {developer}. Todos los derechos reservados."
+}

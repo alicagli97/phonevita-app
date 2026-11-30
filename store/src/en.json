@@ -1,0 +1,82 @@
+{
+  "play_locale": "en-US",
+  "ios_locale": "en-US",
+  "name": "PhoneVita: Phone Test & Care",
+  "subtitle": "Speaker cleaner & device test",
+  "short": "Speaker cleaner, dead pixel fix, screen & sensor tests, battery and root check.",
+  "promo": "Water in the speaker? A stuck pixel? Test and care for your screen, speakers, cameras, sensors and battery with 11 easy tools.",
+  "keywords": "speaker cleaner,water eject,dead pixel,screen test,touch test,mic test,battery,sensor",
+  "intro": "PhoneVita brings 11 handy tools to test, clean and care for your phone in one place. Find out whether your screen, speakers, microphone, cameras, sensors and battery work properly, and get practical care tips along the way.",
+  "features_header": "WHAT YOU GET",
+  "f": [
+    [
+      "Speaker Cleaner",
+      "plays low-frequency tones that help push water and dust out of the speaker."
+    ],
+    [
+      "Pixel Fixer",
+      "fast color cycles that can help revive stuck pixels."
+    ],
+    [
+      "Screen Test",
+      "touch grid, dead pixel and color gradient tests."
+    ],
+    [
+      "Camera Test",
+      "check the front and rear cameras and the flash, with lens cleaning tips."
+    ],
+    [
+      "Microphone Test",
+      "record a short clip, play it back and see the input level."
+    ],
+    [
+      "Charging Port Cleaner",
+      "vibration and sound help loosen dust, plus safe cleaning advice."
+    ],
+    [
+      "Vibration Test",
+      "short, long and pattern vibrations with adjustable strength on supported devices."
+    ]
+  ],
+  "fa": [
+    [
+      "Sensor Test",
+      "accelerometer, gyroscope, compass and fingerprint / face unlock."
+    ],
+    [
+      "Battery Status",
+      "level, health, temperature, voltage and tips for a longer battery life."
+    ],
+    [
+      "Hardware Info",
+      "chipset, cores, RAM, storage, display, sensors and more."
+    ],
+    [
+      "Root Check",
+      "scans for signs of root, an unlocked bootloader and modified system settings."
+    ]
+  ],
+  "fi": [
+    [
+      "Sensor Test",
+      "accelerometer, gyroscope, compass and Face ID / Touch ID."
+    ],
+    [
+      "Battery Status",
+      "level, charging state and tips for a longer battery life."
+    ],
+    [
+      "Hardware Info",
+      "model, RAM, storage, display and system details."
+    ]
+  ],
+  "privacy_header": "PRIVACY FIRST",
+  "privacy": [
+    "No sign-up required.",
+    "Works offline.",
+    "Microphone recordings stay on your device and are never uploaded."
+  ],
+  "languages": "Available in 12 languages and follows your device language automatically.",
+  "note": "Note: PhoneVita cannot repair physical hardware damage. If a problem persists, contact an authorized service center.",
+  "changelog": "First release of PhoneVita: 11 tools to test, clean and care for your phone."
+}

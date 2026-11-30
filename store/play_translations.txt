@@ -1,0 +1,318 @@
+===== LANGUAGE: Turkish (tr-TR) =====
+App name: PhoneVita: Telefon Bakımı
+Short description: Hoparlör temizleme, ölü piksel onarımı, ekran ve sensör testi, pil ve root testi
+Full description:
+PhoneVita, telefonunu test etmen, temizlemen ve bakımını yapman için 11 pratik aracı tek uygulamada toplar. Ekranın, hoparlörün, mikrofonun, kameraların, sensörlerin ve pilin düzgün çalışıp çalışmadığını öğren; bu sırada işe yarar bakım ipuçları al.
+
+NELER VAR?
+• Hoparlör Temizleyici: düşük frekanslı seslerle hoparlördeki suyun ve tozun dışarı atılmasına yardımcı olur.
+• Piksel Onarımı: hızlı renk döngüleriyle takılı piksellerin yeniden çalışmasına yardımcı olabilir.
+• Ekran Testi: dokunmatik ızgara, ölü piksel ve renk geçişi testleri.
+• Kamera Testi: ön ve arka kamerayı ve flaşı kontrol et, lens temizleme ipuçlarını gör.
+• Mikrofon Testi: kısa bir kayıt al, geri dinle ve ses seviyesini gör.
+• Şarj Portu Temizleyici: titreşim ve ses tozun gevşemesine yardımcı olur; güvenli temizlik önerileri de var.
+• Titreşim Testi: kısa, uzun ve desenli titreşimler; destekleyen cihazlarda güç ayarı.
+• Sensör Testi: ivmeölçer, jiroskop, pusula ve parmak izi / yüz tanıma.
+• Pil Durumu: seviye, pil sağlığı, sıcaklık, voltaj ve pil ömrü için öneriler.
+• Donanım Bilgisi: yonga seti, çekirdek sayısı, RAM, depolama, ekran, sensörler ve daha fazlası.
+• Root Kontrolü: root, açık bootloader ve değiştirilmiş sistem ayarı belirtilerini tarar.
+
+GİZLİLİK ÖNCELİKLİ
+• Üyelik gerekmez.
+• İnternetsiz çalışır.
+• Mikrofon kayıtları cihazında kalır, hiçbir yere gönderilmez.
+
+12 dilde kullanılabilir ve cihazının dilini otomatik olarak takip eder.
+
+Not: PhoneVita fiziksel donanım hasarını onaramaz. Sorun devam ederse yetkili bir servise başvur.
+===== END tr-TR =====
+
+===== LANGUAGE: German (de-DE) =====
+App name: PhoneVita: Handy Test & Pflege
+Short description: Lautsprecher-Reiniger, Pixel-Fix, Display- & Sensortest, Akku und Root-Check
+Full description:
+PhoneVita vereint 11 praktische Tools, mit denen du dein Smartphone testen, reinigen und pflegen kannst. Finde heraus, ob Display, Lautsprecher, Mikrofon, Kameras, Sensoren und Akku richtig funktionieren, und erhalte nebenbei hilfreiche Pflegetipps.
+
+DAS BEKOMMST DU
+• Lautsprecher-Reiniger: tieffrequente Töne helfen, Wasser und Staub aus dem Lautsprecher zu drücken.
+• Pixel-Reparatur: schnelle Farbwechsel können helfen, hängende Pixel wiederzubeleben.
+• Display-Test: Touch-Raster, Test auf tote Pixel und Farbverläufe.
+• Kamera-Test: Front- und Rückkamera sowie Blitz prüfen, mit Tipps zur Linsenreinigung.
+• Mikrofon-Test: kurzen Clip aufnehmen, abspielen und den Eingangspegel sehen.
+• Ladebuchsen-Reiniger: Vibration und Ton lösen Staub, dazu Tipps zur sicheren Reinigung.
+• Vibrations-Test: kurze, lange und gemusterte Vibrationen, auf unterstützten Geräten mit einstellbarer Stärke.
+• Sensor-Test: Beschleunigungssensor, Gyroskop, Kompass sowie Fingerabdruck / Gesichtsentsperrung.
+• Akkustatus: Ladestand, Zustand, Temperatur, Spannung und Tipps für eine längere Akkulaufzeit.
+• Hardware-Info: Chipsatz, Kerne, RAM, Speicher, Display, Sensoren und mehr.
+• Root-Prüfung: sucht nach Anzeichen für Root, einen entsperrten Bootloader und veränderte Systemeinstellungen.
+
+PRIVATSPHÄRE ZUERST
+• Keine Registrierung nötig.
+• Funktioniert offline.
+• Mikrofonaufnahmen bleiben auf deinem Gerät und werden nie hochgeladen.
+
+In 12 Sprachen verfügbar – die App folgt automatisch der Sprache deines Geräts.
+
+Hinweis: PhoneVita kann keine physischen Hardwareschäden reparieren. Besteht ein Problem weiter, wende dich an einen autorisierten Kundendienst.
+===== END de-DE =====
+
+===== LANGUAGE: Spanish (Spain) (es-ES) =====
+App name: PhoneVita: Test y cuidado
+Short description: Limpia el altavoz, repara píxeles, prueba pantalla y sensores, batería y root.
+Full description:
+PhoneVita reúne 11 herramientas prácticas para probar, limpiar y cuidar tu móvil en un solo lugar. Descubre si la pantalla, los altavoces, el micrófono, las cámaras, los sensores y la batería funcionan bien, y recibe consejos útiles de mantenimiento.
+
+QUÉ INCLUYE
+• Limpiador de altavoz: reproduce tonos de baja frecuencia que ayudan a expulsar el agua y el polvo del altavoz.
+• Reparar píxeles: ciclos de color rápidos que pueden ayudar a reactivar píxeles atascados.
+• Prueba de pantalla: cuadrícula táctil, prueba de píxeles muertos y degradados de color.
+• Prueba de cámara: comprueba la cámara frontal y trasera y el flash, con consejos para limpiar la lente.
+• Prueba de micrófono: graba un clip corto, escúchalo y mira el nivel de entrada.
+• Limpiador del puerto de carga: la vibración y el sonido ayudan a soltar el polvo, con consejos de limpieza segura.
+• Prueba de vibración: vibraciones cortas, largas y con patrones, con intensidad ajustable en dispositivos compatibles.
+• Prueba de sensores: acelerómetro, giroscopio, brújula y huella / desbloqueo facial.
+• Estado de la batería: nivel, salud, temperatura, voltaje y consejos para que dure más.
+• Info del hardware: chipset, núcleos, RAM, almacenamiento, pantalla, sensores y más.
+• Comprobar root: busca señales de root, bootloader desbloqueado y ajustes del sistema modificados.
+
+TU PRIVACIDAD, PRIMERO
+• Sin registro.
+• Funciona sin conexión.
+• Las grabaciones del micrófono se quedan en tu dispositivo y nunca se suben.
+
+Disponible en 12 idiomas y sigue automáticamente el idioma de tu dispositivo.
+
+Nota: PhoneVita no puede reparar daños físicos del hardware. Si el problema continúa, acude a un servicio técnico autorizado.
+===== END es-ES =====
+
+===== LANGUAGE: French (France) (fr-FR) =====
+App name: PhoneVita : test et entretien
+Short description: Nettoyeur de haut-parleur, pixels bloqués, tests écran/capteurs, batterie, root
+Full description:
+PhoneVita réunit 11 outils pratiques pour tester, nettoyer et entretenir votre téléphone. Vérifiez que l'écran, les haut-parleurs, le micro, les caméras, les capteurs et la batterie fonctionnent bien, et profitez de conseils d'entretien utiles.
+
+AU PROGRAMME
+• Nettoyeur de haut-parleur: des sons basse fréquence aident à expulser l'eau et la poussière du haut-parleur.
+• Réparateur de pixels: des cycles de couleurs rapides peuvent aider à réveiller les pixels bloqués.
+• Test de l'écran: grille tactile, test des pixels morts et dégradés de couleurs.
+• Test de l'appareil photo: vérifiez les caméras avant et arrière et le flash, avec des conseils pour nettoyer l'objectif.
+• Test du micro: enregistrez un court extrait, réécoutez-le et voyez le niveau d'entrée.
+• Nettoyeur de port de charge: vibration et son aident à décoller la poussière, avec des conseils de nettoyage sûr.
+• Test de vibration: vibrations courtes, longues et en motifs, intensité réglable sur les appareils compatibles.
+• Test des capteurs: accéléromètre, gyroscope, boussole et empreinte / déverrouillage facial.
+• État de la batterie: niveau, santé, température, tension et conseils pour une meilleure autonomie.
+• Infos matériel: puce, cœurs, RAM, stockage, écran, capteurs et plus.
+• Vérification root: recherche les signes de root, de bootloader déverrouillé et de réglages système modifiés.
+
+VOTRE VIE PRIVÉE D'ABORD
+• Aucune inscription requise.
+• Fonctionne hors ligne.
+• Les enregistrements du micro restent sur votre appareil et ne sont jamais envoyés.
+
+Disponible en 12 langues, suit automatiquement la langue de votre appareil.
+
+Remarque : PhoneVita ne peut pas réparer les dommages matériels. Si un problème persiste, contactez un centre de service agréé.
+===== END fr-FR =====
+
+===== LANGUAGE: Italian (it-IT) =====
+App name: PhoneVita: test e pulizia
+Short description: Pulizia altoparlante, pixel bloccati, test schermo e sensori, batteria e root.
+Full description:
+PhoneVita riunisce 11 strumenti pratici per testare, pulire e prenderti cura del telefono. Scopri se schermo, altoparlanti, microfono, fotocamere, sensori e batteria funzionano correttamente e ricevi utili consigli di manutenzione.
+
+COSA TROVI
+• Pulizia altoparlante: toni a bassa frequenza che aiutano a espellere acqua e polvere dall'altoparlante.
+• Riparazione pixel: rapidi cicli di colore che possono aiutare a riattivare i pixel bloccati.
+• Test dello schermo: griglia touch, test dei pixel morti e sfumature di colore.
+• Test fotocamera: controlla fotocamera anteriore e posteriore e flash, con consigli per pulire la lente.
+• Test microfono: registra una breve clip, riascoltala e guarda il livello in ingresso.
+• Pulizia porta di ricarica: vibrazione e suono aiutano a staccare la polvere, con consigli per una pulizia sicura.
+• Test vibrazione: vibrazioni brevi, lunghe e a schema, con intensità regolabile sui dispositivi compatibili.
+• Test sensori: accelerometro, giroscopio, bussola e impronta / sblocco col volto.
+• Stato batteria: livello, salute, temperatura, tensione e consigli per una batteria più duratura.
+• Info hardware: chipset, core, RAM, memoria, schermo, sensori e altro.
+• Controllo root: cerca segni di root, bootloader sbloccato e impostazioni di sistema modificate.
+
+PRIVACY AL PRIMO POSTO
+• Nessuna registrazione richiesta.
+• Funziona offline.
+• Le registrazioni del microfono restano sul dispositivo e non vengono mai caricate.
+
+Disponibile in 12 lingue, segue automaticamente la lingua del dispositivo.
+
+Nota: PhoneVita non può riparare danni fisici all'hardware. Se il problema persiste, rivolgiti a un centro assistenza autorizzato.
+===== END it-IT =====
+
+===== LANGUAGE: Portuguese (Brazil) (pt-BR) =====
+App name: PhoneVita: teste e cuidado
+Short description: Limpador de alto-falante, pixels, teste de tela e sensores, bateria e root.
+Full description:
+O PhoneVita reúne 11 ferramentas práticas para testar, limpar e cuidar do seu celular em um só lugar. Descubra se a tela, os alto-falantes, o microfone, as câmeras, os sensores e a bateria estão funcionando bem e receba dicas úteis de cuidado.
+
+O QUE VOCÊ ENCONTRA
+• Limpador de alto-falante: toca sons de baixa frequência que ajudam a expulsar água e poeira do alto-falante.
+• Reparar pixels: ciclos rápidos de cores que podem ajudar a reativar pixels travados.
+• Teste de tela: grade de toque, teste de pixels mortos e gradientes de cor.
+• Teste de câmera: verifique as câmeras frontal e traseira e o flash, com dicas para limpar a lente.
+• Teste de microfone: grave um trecho curto, ouça e veja o nível de entrada.
+• Limpador da entrada de carga: vibração e som ajudam a soltar a poeira, com dicas de limpeza segura.
+• Teste de vibração: vibrações curtas, longas e com padrões, com intensidade ajustável em aparelhos compatíveis.
+• Teste de sensores: acelerômetro, giroscópio, bússola e digital / desbloqueio facial.
+• Status da bateria: nível, saúde, temperatura, tensão e dicas para a bateria durar mais.
+• Info de hardware: chipset, núcleos, RAM, armazenamento, tela, sensores e mais.
+• Verificação de root: procura sinais de root, bootloader desbloqueado e configurações do sistema alteradas.
+
+PRIVACIDADE EM PRIMEIRO LUGAR
+• Sem cadastro.
+• Funciona offline.
+• As gravações do microfone ficam no seu aparelho e nunca são enviadas.
+
+Disponível em 12 idiomas e acompanha automaticamente o idioma do seu aparelho.
+
+Observação: o PhoneVita não consegue reparar danos físicos no hardware. Se o problema continuar, procure uma assistência técnica autorizada.
+===== END pt-BR =====
+
+===== LANGUAGE: Russian (ru-RU) =====
+App name: PhoneVita: тест и уход
+Short description: Очистка динамика, битые пиксели, тест экрана и датчиков, батарея и root.
+Full description:
+PhoneVita объединяет 11 удобных инструментов для проверки, очистки и ухода за телефоном. Узнайте, исправно ли работают экран, динамики, микрофон, камеры, датчики и батарея, и получите полезные советы по уходу.
+
+ЧТО ВНУТРИ
+• Очистка динамика: низкочастотные звуки помогают вытолкнуть воду и пыль из динамика.
+• Восстановление пикселей: быстрая смена цветов может помочь оживить застрявшие пиксели.
+• Тест экрана: сенсорная сетка, проверка битых пикселей и цветовых градиентов.
+• Тест камеры: проверка фронтальной и основной камеры и вспышки, советы по чистке объектива.
+• Тест микрофона: запишите короткий фрагмент, прослушайте его и оцените уровень сигнала.
+• Очистка разъёма зарядки: вибрация и звук помогают стряхнуть пыль; есть советы по безопасной чистке.
+• Тест вибрации: короткая, длинная и узорная вибрация, регулировка силы на поддерживаемых устройствах.
+• Тест датчиков: акселерометр, гироскоп, компас и отпечаток пальца / разблокировка по лицу.
+• Состояние батареи: заряд, износ, температура, напряжение и советы по продлению срока службы.
+• Сведения о железе: чипсет, ядра, ОЗУ, память, экран, датчики и многое другое.
+• Проверка root: ищет признаки root, разблокированного загрузчика и изменённых системных настроек.
+
+КОНФИДЕНЦИАЛЬНОСТЬ ПРЕЖДЕ ВСЕГО
+• Регистрация не нужна.
+• Работает без интернета.
+• Записи с микрофона остаются на устройстве и никуда не отправляются.
+
+Доступно на 12 языках и автоматически следует языку устройства.
+
+Примечание: PhoneVita не может устранить физические повреждения оборудования. Если проблема сохраняется, обратитесь в авторизованный сервисный центр.
+===== END ru-RU =====
+
+===== LANGUAGE: Arabic (ar) =====
+App name: PhoneVita: فحص الهاتف وصيانته
+Short description: منظف السماعة، إصلاح البكسلات، فحص الشاشة والمستشعرات، البطارية وفحص الروت.
+Full description:
+يجمع PhoneVita إحدى عشرة أداة عملية لفحص هاتفك وتنظيفه والعناية به في مكان واحد. اكتشف ما إذا كانت الشاشة والسماعات والميكروفون والكاميرات والمستشعرات والبطارية تعمل بشكل سليم، واحصل على نصائح مفيدة للعناية.
+
+ماذا ستجد
+• منظّف السماعة: يشغّل نغمات منخفضة التردد تساعد على طرد الماء والغبار من السماعة.
+• إصلاح البكسلات: دورات ألوان سريعة قد تساعد على إنعاش البكسلات العالقة.
+• فحص الشاشة: شبكة لمس، وفحص البكسلات الميتة، وتدرجات الألوان.
+• فحص الكاميرا: افحص الكاميرا الأمامية والخلفية والفلاش، مع نصائح لتنظيف العدسة.
+• فحص الميكروفون: سجّل مقطعًا قصيرًا واستمع إليه وشاهد مستوى الإدخال.
+• منظّف منفذ الشحن: يساعد الاهتزاز والصوت على تحريك الغبار، مع نصائح للتنظيف الآمن.
+• فحص الاهتزاز: اهتزازات قصيرة وطويلة وبأنماط، مع ضبط القوة في الأجهزة المدعومة.
+• فحص المستشعرات: مقياس التسارع والجيروسكوب والبوصلة والبصمة / فتح القفل بالوجه.
+• حالة البطارية: المستوى والصحة والحرارة والجهد ونصائح لإطالة عمر البطارية.
+• معلومات العتاد: الشريحة والأنوية والذاكرة والتخزين والشاشة والمستشعرات وغير ذلك.
+• فحص الروت: يبحث عن علامات الروت وفتح محمّل الإقلاع وتعديل إعدادات النظام.
+
+خصوصيتك أولًا
+• لا حاجة إلى التسجيل.
+• يعمل دون اتصال بالإنترنت.
+• تبقى تسجيلات الميكروفون على جهازك ولا تُرفع أبدًا.
+
+متوفر بـ 12 لغة ويتبع لغة جهازك تلقائيًا.
+
+ملاحظة: لا يستطيع PhoneVita إصلاح الأضرار المادية في العتاد. إذا استمرت المشكلة، تواصل مع مركز صيانة معتمد.
+===== END ar =====
+
+===== LANGUAGE: Indonesian (id) =====
+App name: PhoneVita: Tes & Rawat HP
+Short description: Pembersih speaker, perbaikan piksel, tes layar & sensor, baterai, dan cek root.
+Full description:
+PhoneVita menghadirkan 11 alat praktis untuk menguji, membersihkan, dan merawat ponsel Anda dalam satu aplikasi. Cari tahu apakah layar, speaker, mikrofon, kamera, sensor, dan baterai berfungsi dengan baik, sekaligus dapatkan tips perawatan yang berguna.
+
+FITUR
+• Pembersih Speaker: memutar nada frekuensi rendah yang membantu mendorong air dan debu keluar dari speaker.
+• Perbaikan Piksel: siklus warna cepat yang dapat membantu menghidupkan kembali piksel macet.
+• Tes Layar: kisi sentuh, tes piksel mati, dan gradasi warna.
+• Tes Kamera: periksa kamera depan dan belakang serta flash, dengan tips membersihkan lensa.
+• Tes Mikrofon: rekam klip singkat, putar ulang, dan lihat level input.
+• Pembersih Port Pengisian: getaran dan suara membantu melepaskan debu, plus saran pembersihan yang aman.
+• Tes Getaran: getaran pendek, panjang, dan berpola dengan kekuatan yang dapat diatur pada perangkat yang mendukung.
+• Tes Sensor: akselerometer, giroskop, kompas, dan sidik jari / buka dengan wajah.
+• Status Baterai: level, kesehatan, suhu, tegangan, dan tips agar baterai lebih awet.
+• Info Perangkat Keras: chipset, inti, RAM, penyimpanan, layar, sensor, dan lainnya.
+• Cek Root: memindai tanda-tanda root, bootloader yang tidak terkunci, dan setelan sistem yang diubah.
+
+PRIVASI DIUTAMAKAN
+• Tanpa perlu mendaftar.
+• Berfungsi secara offline.
+• Rekaman mikrofon tetap di perangkat Anda dan tidak pernah diunggah.
+
+Tersedia dalam 12 bahasa dan otomatis mengikuti bahasa perangkat Anda.
+
+Catatan: PhoneVita tidak dapat memperbaiki kerusakan fisik perangkat keras. Jika masalah berlanjut, hubungi pusat servis resmi.
+===== END id =====
+
+===== LANGUAGE: Hindi (hi-IN) =====
+App name: PhoneVita: फ़ोन टेस्ट और केयर
+Short description: स्पीकर क्लीनर, डेड पिक्सेल फ़िक्स, स्क्रीन और सेंसर टेस्ट, बैटरी और रूट जाँच
+Full description:
+PhoneVita आपके फ़ोन की जाँच, सफ़ाई और देखभाल के लिए 11 काम के टूल एक ही ऐप में देता है। जानें कि आपकी स्क्रीन, स्पीकर, माइक्रोफ़ोन, कैमरा, सेंसर और बैटरी ठीक से काम कर रहे हैं या नहीं, और साथ में उपयोगी देखभाल सुझाव पाएँ।
+
+क्या मिलेगा
+• स्पीकर क्लीनर: कम आवृत्ति वाली ध्वनियाँ स्पीकर से पानी और धूल बाहर निकालने में मदद करती हैं।
+• पिक्सेल फ़िक्सर: तेज़ रंग चक्र अटके पिक्सेल को फिर से चालू करने में मदद कर सकते हैं।
+• स्क्रीन टेस्ट: टच ग्रिड, डेड पिक्सेल और रंग ग्रेडिएंट टेस्ट।
+• कैमरा टेस्ट: आगे और पीछे के कैमरे और फ़्लैश की जाँच करें, लेंस साफ़ करने के सुझावों के साथ।
+• माइक्रोफ़ोन टेस्ट: छोटी क्लिप रिकॉर्ड करें, सुनें और इनपुट स्तर देखें।
+• चार्जिंग पोर्ट क्लीनर: कंपन और ध्वनि धूल को ढीला करने में मदद करते हैं, साथ में सुरक्षित सफ़ाई के सुझाव।
+• वाइब्रेशन टेस्ट: छोटे, लंबे और पैटर्न वाले वाइब्रेशन, समर्थित डिवाइस पर तीव्रता बदलने की सुविधा के साथ।
+• सेंसर टेस्ट: एक्सेलेरोमीटर, जाइरोस्कोप, कम्पास और फ़िंगरप्रिंट / फ़ेस अनलॉक।
+• बैटरी स्थिति: स्तर, सेहत, तापमान, वोल्टेज और बैटरी की लंबी उम्र के सुझाव।
+• हार्डवेयर जानकारी: चिपसेट, कोर, RAM, स्टोरेज, डिस्प्ले, सेंसर और बहुत कुछ।
+• रूट जाँच: रूट, अनलॉक बूटलोडर और बदली गई सिस्टम सेटिंग्स के संकेत खोजता है।
+
+आपकी निजता सबसे पहले
+• साइन-अप की ज़रूरत नहीं।
+• बिना इंटरनेट के काम करता है।
+• माइक्रोफ़ोन रिकॉर्डिंग आपके डिवाइस पर ही रहती है और कभी अपलोड नहीं होती।
+
+12 भाषाओं में उपलब्ध और आपके डिवाइस की भाषा अपने-आप अपनाता है।
+
+ध्यान दें: PhoneVita हार्डवेयर की भौतिक क्षति की मरम्मत नहीं कर सकता। समस्या बनी रहे तो किसी अधिकृत सर्विस सेंटर से संपर्क करें।
+===== END hi-IN =====
+
+===== LANGUAGE: Japanese (ja-JP) =====
+App name: PhoneVita: スマホ診断・クリーナー
+Short description: スピーカー水抜き、ドット抜け修復、画面・センサーテスト、バッテリー、root確認
+Full description:
+PhoneVitaは、スマホのテスト・クリーニング・メンテナンスに役立つ11のツールをひとつにまとめたアプリです。画面、スピーカー、マイク、カメラ、センサー、バッテリーが正常に動作しているかを確認し、役立つお手入れのヒントも得られます。
+
+主な機能
+• スピーカークリーナー: 低周波の音でスピーカー内の水やホコリを押し出すのを助けます。
+• ピクセル修復: 高速な色の切り替えで、固まったピクセルの回復を助けることがあります。
+• 画面テスト: タッチグリッド、ドット抜けテスト、カラーグラデーション。
+• カメラテスト: 前面・背面カメラとフラッシュを確認。レンズのお手入れのヒント付き。
+• マイクテスト: 短く録音して再生し、入力レベルを確認できます。
+• 充電ポートクリーナー: 振動と音でホコリを浮かせます。安全な掃除方法のアドバイス付き。
+• バイブレーションテスト: 短い・長い・パターンの振動。対応端末では強さも調整できます。
+• センサーテスト: 加速度センサー、ジャイロスコープ、コンパス、指紋/顔認証。
+• バッテリー状態: 残量、劣化状態、温度、電圧と、バッテリーを長持ちさせるヒント。
+• ハードウェア情報: チップセット、コア数、RAM、ストレージ、ディスプレイ、センサーなど。
+• ルートチェック: root化、ブートローダーのアンロック、システム設定の変更の兆候をスキャン。
+
+プライバシーを最優先
+• 登録不要。
+• オフラインで動作。
+• マイクの録音は端末内に保存され、アップロードされることはありません。
+
+12言語に対応し、端末の言語に自動で切り替わります。
+
+ご注意:PhoneVitaはハードウェアの物理的な損傷を修理することはできません。問題が続く場合は、正規サービスセンターにご相談ください。
+===== END ja-JP =====

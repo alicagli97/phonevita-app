@@ -1,0 +1,367 @@
+{
+  "@@locale": "en",
+  "appTitle": "PhoneVita",
+  "appTagline": "Test, clean and care for your device.",
+  "ready": "Ready",
+  "start": "Start",
+  "stop": "Stop",
+  "cancel": "Cancel",
+  "ok": "OK",
+  "gotIt": "Got it",
+  "waitingData": "Waiting for data…",
+  "on": "On",
+  "off": "Off",
+  "unknown": "Unknown",
+  "secondsShort": "{n} s",
+  "@secondsShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "percent": "{n}%",
+  "@percent": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "minutesShort": "{n} min",
+  "@minutesShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "toolSpeakerTitle": "Speaker Cleaner",
+  "toolSpeakerSub": "Eject water and dust with sound",
+  "toolPixelTitle": "Pixel Fixer",
+  "toolPixelSub": "Revive stuck pixels with color cycling",
+  "toolScreenTitle": "Screen Test",
+  "toolScreenSub": "Touch and dead pixel check",
+  "toolCameraTitle": "Camera Test",
+  "toolCameraSub": "Front/rear camera and lens check",
+  "toolMicTitle": "Microphone Test",
+  "toolMicSub": "Record, play back, see the level",
+  "toolPortTitle": "Charging Port Cleaner",
+  "toolPortSub": "Vibration + low-frequency sound",
+  "toolVibrationTitle": "Vibration Test",
+  "toolVibrationSub": "Try the vibration motor",
+  "toolSensorTitle": "Sensor Test",
+  "toolSensorSub": "Accelerometer, gyroscope, compass, fingerprint",
+  "toolBatteryTitle": "Battery Status",
+  "toolBatterySub": "Level, health, temperature",
+  "toolHardwareTitle": "Hardware Info",
+  "toolHardwareSub": "Processor, RAM, storage, display",
+  "toolRootTitle": "Root Check",
+  "toolRootSub": "Scan your device's security",
+  "flashWarningTitle": "Photosensitivity warning",
+  "flashWarningBody": "This tool shows rapidly flashing colors. Do not use it if you have a history of photosensitive epilepsy. Avoid looking directly at the screen while it runs.",
+  "speakerModeStandard": "Standard · 165 Hz",
+  "speakerModeIntense": "Intense · Sweep",
+  "speakerStart": "Start Cleaning",
+  "speakerDone": "Cleaning complete. Repeat 2–3 times if needed.",
+  "speakerInfo": "Turn the volume all the way up and hold the phone with the speaker facing down. Low-frequency vibration helps push water and dust out of the speaker. Unplug any headphones.",
+  "pixelInfo": "Stuck pixels (dots that stay one color) can sometimes be revived by fast color changes. Fully black \"dead\" pixels are usually a hardware fault and cannot be fixed by software. Use the Screen Test first to find the faulty pixel.",
+  "pixelDuration": "Duration",
+  "pixelMethod": "Method",
+  "pixelCycleTitle": "Color cycle",
+  "pixelCycleSub": "The whole screen cycles through red, green, blue, white and black",
+  "pixelNoiseTitle": "Noise",
+  "pixelNoiseSub": "Random colored blocks on every frame",
+  "pixelStart": "Start Repair",
+  "pixelTapToStop": "Tap the screen to stop.",
+  "pixelRunning": "{time} · tap to stop",
+  "@pixelRunning": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "screenTouchTitle": "Touch Test",
+  "screenTouchSub": "Drag your finger over every square. A square that does not turn green means the touchscreen is not responding in that area.",
+  "screenDeadPixelTitle": "Dead / Stuck Pixel Test",
+  "screenDeadPixelSub": "The screen fills with solid colors one by one. Look for dots of a different color. Tap to go to the next color.",
+  "screenGradientTitle": "Color Gradient",
+  "screenGradientSub": "Check for color banding and uneven tint.",
+  "screenInfo": "Problems are easier to see with maximum brightness in a dark room.",
+  "touchDoneTitle": "Touchscreen works",
+  "touchDoneBody": "Every area of the screen detected your touch.",
+  "colorBlack": "Black",
+  "colorWhite": "White",
+  "colorRed": "Red",
+  "colorGreen": "Green",
+  "colorBlue": "Blue",
+  "colorGray": "Gray",
+  "cameraNotFound": "No camera was found on this device.",
+  "cameraPermissionDenied": "Camera permission was not granted. You can allow it in Settings > Apps.",
+  "cameraOpenError": "Could not open the camera: {error}",
+  "@cameraOpenError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraFront": "Front camera",
+  "cameraBack": "Rear camera",
+  "cameraExternal": "External camera",
+  "cameraNoFlash": "This camera has no flash.",
+  "flashTest": "Test Flash",
+  "flashOff": "Turn Off Flash",
+  "cameraInfo": "If the image is blurry or hazy, wipe the lens with a microfiber cloth in circular motions. Paper towels and t-shirts can scratch the lens. If spots remain after cleaning, there may be moisture inside or a hardware fault.",
+  "micPermission": "Microphone permission is required. You can allow it in Settings.",
+  "micIdle": "Record a {seconds}-second clip and play it back.",
+  "@micIdle": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "micRecording": "Recording… {seconds} s",
+  "@micRecording": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "micRecorded": "Recording ready. Listen to check the clarity.",
+  "micPlaying": "Playing…",
+  "micStartRecording": "Start Recording",
+  "micRecordAgain": "Record Again",
+  "micStopRecording": "Stop Recording",
+  "micListen": "Play Recording",
+  "micVerdictLow": "Very little sound was detected. The microphone hole may be blocked; clean it gently with a soft brush and try again.",
+  "micVerdictMedium": "The microphone works, but the level is a bit low.",
+  "micVerdictGood": "The microphone picks up sound clearly.",
+  "micInfo": "Hold the phone at normal talking distance and speak. The recording stays on your device and is never uploaded.",
+  "portRunning": "Applying vibration… {seconds} s",
+  "@portRunning": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "portInfo": "Hold the phone with the port facing down. Vibration helps loosen dust and water droplets. For stuck lint and dirt, turn the phone off and gently clean the port with a plastic toothpick or a dry, soft brush. Never use metal objects or liquids.",
+  "portWetInfo": "If the port is wet, wait at least 30 minutes for it to dry before charging.",
+  "vibNoVibrator": "No vibration motor was detected, or vibration is turned off.",
+  "vibBasicTests": "Basic tests",
+  "vibShort": "Short vibration",
+  "vibLong": "Long vibration (2 s)",
+  "vibHeartbeat": "Heartbeat pattern",
+  "vibSos": "SOS pattern",
+  "vibSuccess": "Success notification",
+  "vibStrength": "Vibration strength",
+  "vibStrengthHint": "Releases a vibration at the selected strength when you let go of the slider.",
+  "vibInfo": "If vibration is weak, rattling or missing, first check silent mode and the vibration options in accessibility settings. If those are correct, the vibration motor may be faulty.",
+  "sensorUnavailable": "This sensor is not available on this device.",
+  "compass": "Compass",
+  "compassUnavailable": "This device has no magnetic sensor (compass).",
+  "compassHint": "Hold the phone flat. If it drifts, calibrate by moving the phone in a figure 8.",
+  "compassDirections": "N,NE,E,SE,S,SW,W,NW",
+  "accelerometer": "Accelerometer",
+  "gyroscope": "Gyroscope",
+  "magnetometer": "Magnetometer",
+  "total": "Total",
+  "biometricTitle": "Fingerprint / Face recognition",
+  "biometricTest": "Test Biometric Sensor",
+  "biometricWaiting": "Waiting…",
+  "biometricNone": "No fingerprint or face is enrolled. Add a biometric lock in your device settings and try again.",
+  "biometricReason": "Authenticate to test the biometric sensor",
+  "biometricSuccess": "Success. The sensor works ({types}).",
+  "@biometricSuccess": {
+    "placeholders": {
+      "types": {
+        "type": "String"
+      }
+    }
+  },
+  "biometricFailed": "Authentication was not completed. Please try again.",
+  "biometricError": "Could not start the test: {error}",
+  "@biometricError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "bioFingerprint": "fingerprint",
+  "bioFace": "face recognition",
+  "bioIris": "iris",
+  "bioGeneric": "biometric",
+  "sensorInfo": "With the phone lying still on a table, the accelerometer total should be about 9.8 m/s² and the gyroscope values close to 0. If the values do not change when you rotate the phone, the sensor may be faulty.",
+  "batteryCharging": "Charging",
+  "batteryFull": "Full",
+  "batteryDischarging": "Not charging",
+  "batteryNotCharging": "Plugged in, not charging",
+  "batteryDetails": "Details",
+  "batteryStatus": "Status",
+  "batterySaver": "Battery saver",
+  "batteryHealth": "Battery health",
+  "healthGood": "Good",
+  "healthOverheat": "Overheated",
+  "healthDead": "Dead (replace)",
+  "healthOverVoltage": "Over voltage",
+  "healthCold": "Too cold",
+  "healthFailure": "Failure",
+  "powerSource": "Power source",
+  "plugAc": "Wall adapter",
+  "plugUsb": "USB",
+  "plugWireless": "Wireless",
+  "plugNone": "Not plugged in",
+  "temperature": "Temperature",
+  "voltage": "Voltage",
+  "current": "Current",
+  "technology": "Technology",
+  "batteryIosInfo": "iOS does not share the battery health percentage with apps. To see it: Settings > Battery > Battery Health & Charging.",
+  "tips": "Tips",
+  "tipHot": "The battery is hot ({temp}°C). Take the phone out of the sun and its case and let it cool; don't charge it while hot.",
+  "@tipHot": {
+    "placeholders": {
+      "temp": {
+        "type": "String"
+      }
+    }
+  },
+  "tipLow": "Battery is low. Regularly draining the battery to 0% shortens its life.",
+  "tip2080": "For a longer battery life, keep the charge between 20% and 80% when possible.",
+  "tipCharger": "Use an original or certified charger; never charge the phone under a pillow.",
+  "hwLoadError": "Could not read the information: {error}",
+  "@hwLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "hwEmulator": "Emulator",
+  "hwSimulator": "Simulator",
+  "hwSystem": "System",
+  "hwAndroidVersion": "Android version",
+  "hwApiLevel": "API level",
+  "hwSecurityPatch": "Security patch",
+  "hwKernel": "Kernel",
+  "hwBuild": "Build number",
+  "hwUptime": "Uptime",
+  "uptimeDaysHours": "{days} d {hours} h",
+  "@uptimeDaysHours": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "uptimeHoursMinutes": "{hours} h {minutes} min",
+  "@uptimeHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "hwProcessor": "Processor",
+  "hwChipset": "Chipset",
+  "hwHardwareCode": "Hardware code",
+  "hwCores": "Cores",
+  "hwMaxFreq": "Max frequency",
+  "hwArch": "Architecture",
+  "hwRam": "RAM",
+  "hwStorage": "Storage",
+  "hwUsed": "{amount} used",
+  "@hwUsed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "hwTotal": "Total {amount}",
+  "@hwTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "hwScreen": "Display",
+  "hwResolution": "Resolution",
+  "hwSizeApprox": "Size (approx.)",
+  "hwDensity": "Density",
+  "hwRefresh": "Refresh rate",
+  "hwFeatures": "Hardware features",
+  "hwSensors": "Sensors ({count})",
+  "@hwSensors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hwInfo": "Values are read from the device's operating system. Some manufacturers do not share chipset or frequency information.",
+  "hwVersion": "Version",
+  "hwDeviceName": "Device name",
+  "hwModelCode": "Model code",
+  "featMobile": "Mobile network",
+  "featFingerprint": "Fingerprint",
+  "featFace": "Face unlock",
+  "featFlash": "Flash",
+  "featFrontCamera": "Front camera",
+  "featBarometer": "Barometer",
+  "featStepCounter": "Step counter",
+  "featHeartRate": "Heart rate sensor",
+  "featIr": "Infrared (IR)",
+  "featCompass": "Compass",
+  "rootScanning": "Scanning device…",
+  "rootEmulatorInfo": "The app is running on an emulator. Emulators often ship with test settings, so some warnings are normal.",
+  "rootChecksTitle": "Checks performed",
+  "rootRescan": "Scan Again",
+  "rootSummary": "Checks: {count} · Warnings: {found}",
+  "@rootSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "found": {
+        "type": "int"
+      }
+    }
+  },
+  "checkFound": "Found",
+  "checkClean": "Clean",
+  "rootCleanTitle": "No root found",
+  "rootWarnTitle": "No root, but be careful",
+  "rootDetectedTitle": "Root detected",
+  "verdictCleanSub": "Your device looks original and secure.",
+  "verdictWarnSub": "No clear sign of root, but some security settings have been changed.",
+  "verdictDetectedSub": "This device's security restrictions appear to have been removed.",
+  "rootInfoAndroid": "Root means full administrator access on Android. On rooted devices, banking apps, Google Wallet and some games may not work, and malware can do more damage. Root hidden with tools such as Magisk DenyList cannot always be detected.",
+  "chkSuBinaryT": "su binary",
+  "chkSuBinaryD": "Searched the system for the privilege escalation (su) binary.",
+  "chkWhichSuT": "su command",
+  "chkWhichSuD": "Tried whether the \"su\" command can be run.",
+  "chkTracesT": "Magisk / KernelSU traces",
+  "chkTracesD": "Searched for folders left by root tools.",
+  "chkAppsT": "Root manager app",
+  "chkAppsD": "Searched for apps such as Magisk, KernelSU and SuperSU.",
+  "chkTestKeysT": "Test-signed system",
+  "chkTestKeysD": "Is the system signed with unofficial keys?",
+  "chkPropsT": "Unsafe system settings",
+  "chkPropsD": "Debuggable and secure system settings.",
+  "chkSystemRwT": "Writable system partition",
+  "chkSystemRwD": "Is the system partition mounted as writable?",
+  "chkBootloaderT": "Bootloader lock",
+  "chkBootloaderD": "Is the bootloader unlocked? (Required for rooting.)"
+}
