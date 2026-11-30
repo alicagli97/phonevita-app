@@ -1,0 +1,74 @@
+# App Store Connect mağaza bilgileri: 12 dilde ad, alt başlık, açıklama,
+# anahtar kelimeler, tanıtım metni, URL'ler ve ekran görüntüleri.
+#
+# Kaynak: ios/fastlane/metadata ve ios/fastlane/screenshots
+# (store/build_listings.py ve store/compose_screenshots.py üretir).
+#
+# Derleme yüklemez, incelemeye göndermez. Sırlar ios.yml ile aynı:
+#   APPSTORE_KEY_ID, APPSTORE_ISSUER_ID, APPSTORE_KEY_P8
+#
+# Linux'ta çalışır: özel depoda macOS dakikaları 10 kat sayılıyor.
+name: iOS mağaza bilgileri
+
+on:
+  workflow_dispatch:
+    inputs:
+      ekran_goruntuleri:
+        description: "Ekran görüntülerini de yükle (mevcutların yerine geçer)"
+        type: boolean
+        default: true
+
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+
+      - name: fastlane
+        run: gem install fastlane --no-document
+
+      - name: API anahtarı
+        env:
+          ANAHTAR_KIMLIGI: ${{ secrets.APPSTORE_KEY_ID }}
+          YAYINCI: ${{ secrets.APPSTORE_ISSUER_ID }}
+          ANAHTAR: ${{ secrets.APPSTORE_KEY_P8 }}
+        run: |
+          if [ -z "$ANAHTAR" ]; then echo "::error::APPSTORE_KEY_P8 tanımlı değil"; exit 1; fi
+          python3 - <<'PY'
+          import json, os
+          json.dump({"key_id": os.environ["ANAHTAR_KIMLIGI"],
+                     "issuer_id": os.environ["YAYINCI"],
+                     "key": os.environ["ANAHTAR"],
+                     "in_house": False},
+                    open(os.path.join(os.environ["RUNNER_TEMP"], "asc.json"), "w"))
+          PY
+
+      - name: Mağaza bilgilerini gönder
+        run: |
+          EKRAN="--skip_screenshots true"
+          if [ "${{ inputs.ekran_goruntuleri }}" = "true" ]; then
+            EKRAN="--screenshots_path ios/fastlane/screenshots --overwrite_screenshots true"
+          fi
+          fastlane deliver \
+            --api_key_path "$RUNNER_TEMP/asc.json" \
+            --app_identifier com.phonevita.app \
+            --platform ios \
+            --app_version 1.0 \
+            --skip_binary_upload true \
+            --metadata_path ios/fastlane/metadata \
+            $EKRAN \
+            --primary_category UTILITIES \
+            --copyright "2026 PhoneVita" \
+            --force true \
+            --submit_for_review false \
+            --run_precheck_before_submit false
+
+      - name: Temizlik
+        if: always()
+        run: rm -f "$RUNNER_TEMP/asc.json"
