@@ -53,3 +53,6 @@ app.*.map.json
 *.p12
 *.mobileprovision
 *.cer
+
+# App Review iletişim bilgisi (telefon) depoya girmez
+/ios/fastlane/metadata/review_information/
