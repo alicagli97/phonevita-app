@@ -26,6 +26,11 @@ on:
         type: choice
         options: [dogrula, yukle]
         default: dogrula
+      makine:
+        description: "GitHub Mac makinesi (arm64 dolu ise Intel dene)"
+        type: choice
+        options: [macos-latest, macos-26, macos-15-intel, macos-26-intel]
+        default: macos-15-intel
       build_numarasi:
         description: "CFBundleVersion (boş bırakılırsa çalışma numarası kullanılır)"
         required: false
@@ -36,7 +41,7 @@ env:
 
 jobs:
   derle:
-    runs-on: macos-latest
+    runs-on: ${{ inputs.makine }}
     timeout-minutes: 60
 
     steps:
