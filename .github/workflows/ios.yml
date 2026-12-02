@@ -58,6 +58,9 @@ jobs:
 
       - uses: subosito/flutter-action@v2
         with:
+          # Yereldeki sürümle aynı: yeni sürümler material.dart'ı kullanımdan
+          # kaldırıldı diye işaretliyor ve analyze düşüyor
+          flutter-version: 3.44.8
           channel: stable
           cache: true
 
